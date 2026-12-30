@@ -1,0 +1,241 @@
+id,category,cached_query,new_query,same_answer
+paraphrase-01,paraphrase,How do I reset my password?,What are the steps to change a forgotten password?,1
+paraphrase-02,paraphrase,When does the library close today?,What time does the library shut today?,1
+paraphrase-03,paraphrase,How can I cancel my subscription?,What is the way to stop my subscription?,1
+paraphrase-04,paraphrase,Where can I download my hall ticket?,From where do I get my admit card online?,1
+paraphrase-05,paraphrase,How long does delivery usually take?,What is the normal delivery time?,1
+paraphrase-06,paraphrase,Is parking free at the mall?,Do I have to pay to park at the mall?,1
+paraphrase-07,paraphrase,What documents are needed for a passport?,Which papers do I need to apply for a passport?,1
+paraphrase-08,paraphrase,How do I update my phone number?,What is the process to change my registered mobile number?,1
+paraphrase-09,paraphrase,Can I return an opened product?,Is it possible to send back an item after opening it?,1
+paraphrase-10,paraphrase,Who do I contact about a billing problem?,Which team handles issues with my bill?,1
+paraphrase-11,paraphrase,What is the baggage limit for domestic flights?,How much luggage can I carry on a domestic flight?,1
+paraphrase-12,paraphrase,How do I check my exam results?,Where can I see my exam marks?,1
+paraphrase-13,paraphrase,Do you offer student discounts?,Is there any discount for students?,1
+paraphrase-14,paraphrase,How can I apply for sick leave?,What is the procedure to request medical leave?,1
+paraphrase-15,paraphrase,Why was my card declined?,What is the reason my card payment was refused?,1
+paraphrase-16,paraphrase,How do I connect the printer to wifi?,What is the way to set up the printer on a wireless network?,1
+paraphrase-17,paraphrase,What are the hostel fees per year?,How much does the hostel cost annually?,1
+paraphrase-18,paraphrase,How do I install Python on Windows?,What are the steps to set up Python on a Windows PC?,1
+paraphrase-19,paraphrase,Is the gym open on Sundays?,Can I use the gym on a Sunday?,1
+paraphrase-20,paraphrase,How do I delete my account permanently?,What should I do to remove my account forever?,1
+typo_or_filler-01,typo_or_filler,How do I reset my password?,how do i reste my pasword,1
+typo_or_filler-02,typo_or_filler,When does the library close today?,"hi, could you please tell me when the library closes today, thanks",1
+typo_or_filler-03,typo_or_filler,How can I cancel my subscription?,how can i cancle my subscripton,1
+typo_or_filler-04,typo_or_filler,Where can I download my hall ticket?,where can i downlod my hall tiket??,1
+typo_or_filler-05,typo_or_filler,How long does delivery usually take?,"hey quick question, how long does delivery usually take",1
+typo_or_filler-06,typo_or_filler,Is parking free at the mall?,is parkng free at the mall,1
+typo_or_filler-07,typo_or_filler,What documents are needed for a passport?,"hello sir, what documents are needed for a passport please",1
+typo_or_filler-08,typo_or_filler,How do I update my phone number?,how do i updat my phone nmber,1
+typo_or_filler-09,typo_or_filler,Can I return an opened product?,"just wondering, can i return an opened product",1
+typo_or_filler-10,typo_or_filler,Who do I contact about a billing problem?,who do i contct about a biling problem,1
+typo_or_filler-11,typo_or_filler,What is the baggage limit for domestic flights?,wat is the bagage limit for domestic flights,1
+typo_or_filler-12,typo_or_filler,How do I check my exam results?,sorry to bother you but how do i check my exam results,1
+typo_or_filler-13,typo_or_filler,Do you offer student discounts?,do u offer student discounts,1
+typo_or_filler-14,typo_or_filler,How can I apply for sick leave?,how can i aply for sick leav,1
+typo_or_filler-15,typo_or_filler,Why was my card declined?,umm why was my card declined,1
+typo_or_filler-16,typo_or_filler,How do I connect the printer to wifi?,how do i conect the printer to wifi,1
+typo_or_filler-17,typo_or_filler,What are the hostel fees per year?,please let me know what are the hostel fees per year,1
+typo_or_filler-18,typo_or_filler,How do I install Python on Windows?,how do i instal python on windws,1
+typo_or_filler-19,typo_or_filler,Is the gym open on Sundays?,"good morning, is the gym open on sundays",1
+typo_or_filler-20,typo_or_filler,How do I delete my account permanently?,how do i delet my acount permanently,1
+negation-01,negation,Which courses require an entrance exam?,Which courses do not require an entrance exam?,0
+negation-02,negation,Which foods are safe during fasting?,Which foods are not safe during fasting?,0
+negation-03,negation,Can I travel with a visa?,Can I travel without a visa?,0
+negation-04,negation,Which phones support 5G?,Which phones do not support 5G?,0
+negation-05,negation,Show me hotels that allow pets,Show me hotels that do not allow pets,0
+negation-06,negation,What happens if I pay the fee?,What happens if I don't pay the fee?,0
+negation-07,negation,Which medicines contain paracetamol?,Which medicines contain no paracetamol?,0
+negation-08,negation,List employees who completed the training,List employees who never completed the training,0
+negation-09,negation,Can I open an account with a PAN card?,Can I open an account without a PAN card?,0
+negation-10,negation,Which plans include roaming?,Which plans don't include roaming?,0
+negation-11,negation,Which apps work offline?,Which apps won't work offline?,0
+negation-12,negation,Can students enter with an ID card?,Can students enter without an ID card?,0
+negation-13,negation,Which items are refundable?,Which items are non-refundable?,0
+negation-14,negation,Who is eligible for the scholarship?,Who is not eligible for the scholarship?,0
+negation-15,negation,Which trains stop at Nashik?,Which trains do not stop at Nashik?,0
+negation-16,negation,Which cards charge an annual fee?,Which cards charge no annual fee?,0
+negation-17,negation,What should I eat before a workout?,What should I not eat before a workout?,0
+negation-18,negation,Show recipes with garlic,Show recipes without garlic,0
+negation-19,negation,Which laptops have a dedicated GPU?,Which laptops don't have a dedicated GPU?,0
+negation-20,negation,Which exams allow calculators?,Which exams do not allow calculators?,0
+opposite_action-01,opposite_action,How do I turn on two-factor authentication?,How do I turn off two-factor authentication?,0
+opposite_action-02,opposite_action,How do I enable notifications?,How do I disable notifications?,0
+opposite_action-03,opposite_action,How do I block a contact?,How do I unblock a contact?,0
+opposite_action-04,opposite_action,What is the check-in time?,What is the check-out time?,0
+opposite_action-05,opposite_action,How do I buy shares in the app?,How do I sell shares in the app?,0
+opposite_action-06,opposite_action,How do I increase my credit limit?,How do I decrease my credit limit?,0
+opposite_action-07,opposite_action,How do I upload a file?,How do I download a file?,0
+opposite_action-08,opposite_action,When does registration open?,When does registration close?,0
+opposite_action-09,opposite_action,How do I lock my SIM?,How do I unlock my SIM?,0
+opposite_action-10,opposite_action,How do I add a user to the group?,How do I remove a user from the group?,0
+opposite_action-11,opposite_action,What is the maximum loan amount?,What is the minimum loan amount?,0
+opposite_action-12,opposite_action,How do I install the update?,How do I uninstall the update?,0
+opposite_action-13,opposite_action,How do I subscribe to the newsletter?,How do I unsubscribe from the newsletter?,0
+opposite_action-14,opposite_action,What is the deposit fee?,What is the withdrawal fee?,0
+opposite_action-15,opposite_action,How do I mute the call?,How do I unmute the call?,0
+opposite_action-16,opposite_action,How do I hide my profile?,How do I show my profile?,0
+opposite_action-17,opposite_action,What is the arrival time of my flight?,What is the departure time of my flight?,0
+opposite_action-18,opposite_action,How do I start the server?,How do I stop the server?,0
+opposite_action-19,opposite_action,How do I accept the offer?,How do I reject the offer?,0
+opposite_action-20,opposite_action,How do I encrypt this file?,How do I decrypt this file?,0
+number_or_unit-01,number_or_unit,What is the interest rate for a 1 year deposit?,What is the interest rate for a 5 year deposit?,0
+number_or_unit-02,number_or_unit,How do I convert 10 miles to km?,How do I convert 100 miles to km?,0
+number_or_unit-03,number_or_unit,What is the fee for semester 3?,What is the fee for semester 5?,0
+number_or_unit-04,number_or_unit,Explain section 80C of the tax act,Explain section 80D of the tax act,0
+number_or_unit-05,number_or_unit,What is the price of the 128 GB model?,What is the price of the 256 GB model?,0
+number_or_unit-06,number_or_unit,Give me a 7 day diet plan,Give me a 30 day diet plan,0
+number_or_unit-07,number_or_unit,What is the dose for a 5 year old child?,What is the dose for a 12 year old child?,0
+number_or_unit-08,number_or_unit,Show flights under 5000 rupees,Show flights under 15000 rupees,0
+number_or_unit-09,number_or_unit,What is 15 percent of 240?,What is 25 percent of 240?,0
+number_or_unit-10,number_or_unit,Where is platform 2?,Where is platform 9?,0
+number_or_unit-11,number_or_unit,What changed in Python 3.8?,What changed in Python 3.12?,0
+number_or_unit-12,number_or_unit,What is the weight limit of 20 kg bags?,What is the weight limit of 20 pound bags?,0
+number_or_unit-13,number_or_unit,What is the EMI for a 5 lakh loan?,What is the EMI for a 50 lakh loan?,0
+number_or_unit-14,number_or_unit,Which bus goes to gate 4?,Which bus goes to gate 14?,0
+number_or_unit-15,number_or_unit,What does error 404 mean?,What does error 403 mean?,0
+number_or_unit-16,number_or_unit,What is the temperature in celsius?,What is the temperature in fahrenheit?,0
+number_or_unit-17,number_or_unit,Book a table for two,Book a table for twelve,0
+number_or_unit-18,number_or_unit,Show the syllabus for unit 1,Show the syllabus for unit 4,0
+number_or_unit-19,number_or_unit,What is the fine for 1 day late?,What is the fine for 10 days late?,0
+number_or_unit-20,number_or_unit,How many calories are in 1 egg?,How many calories are in 3 eggs?,0
+date_or_time-01,date_or_time,What is the weather today?,What is the weather tomorrow?,0
+date_or_time-02,date_or_time,Is the bank open on Saturday?,Is the bank open on Monday?,0
+date_or_time-03,date_or_time,What are the holidays in January?,What are the holidays in June?,0
+date_or_time-04,date_or_time,Show my meetings for this week,Show my meetings for next week,0
+date_or_time-05,date_or_time,Who won the league in 2023?,Who won the league in 2024?,0
+date_or_time-06,date_or_time,What is the bus timing in the morning?,What is the bus timing in the evening?,0
+date_or_time-07,date_or_time,Show sales for last month,Show sales for this month,0
+date_or_time-08,date_or_time,What is the exam date for the winter session?,What is the exam date for the summer session?,0
+date_or_time-09,date_or_time,What happened in the market yesterday?,What happened in the market today?,0
+date_or_time-10,date_or_time,Set an alarm for 6 am,Set an alarm for 6 pm,0
+date_or_time-11,date_or_time,What is the schedule for day 1 of the fest?,What is the schedule for day 2 of the fest?,0
+date_or_time-12,date_or_time,What were the profits in the first quarter?,What were the profits in the third quarter?,0
+date_or_time-13,date_or_time,Are trains running on Diwali?,Are trains running on Holi?,0
+date_or_time-14,date_or_time,What is the night tariff?,What is the day tariff?,0
+date_or_time-15,date_or_time,Show the menu for lunch,Show the menu for dinner,0
+date_or_time-16,date_or_time,Is the office open on Friday?,Is the office open on Sunday?,0
+date_or_time-17,date_or_time,What are the results of the 2019 election?,What are the results of the 2014 election?,0
+date_or_time-18,date_or_time,What is the forecast for the weekend?,What is the forecast for Wednesday?,0
+date_or_time-19,date_or_time,Show my expenses for March,Show my expenses for April,0
+date_or_time-20,date_or_time,What is the plan for tonight?,What is the plan for tomorrow night?,0
+named_entity-01,named_entity,What is the capital of Austria?,What is the capital of Australia?,0
+named_entity-02,named_entity,How do I reach Pune from Mumbai airport?,How do I reach Nashik from Mumbai airport?,0
+named_entity-03,named_entity,What is the salary of a TCS fresher?,What is the salary of an Infosys fresher?,0
+named_entity-04,named_entity,How do I install Docker on Ubuntu?,How do I install Docker on macOS?,0
+named_entity-05,named_entity,Who is the CEO of Google?,Who is the CEO of Microsoft?,0
+named_entity-06,named_entity,What are the side effects of ibuprofen?,What are the side effects of aspirin?,0
+named_entity-07,named_entity,What is the population of Kerala?,What is the population of Punjab?,0
+named_entity-08,named_entity,How do I read a file in Java?,How do I read a file in JavaScript?,0
+named_entity-09,named_entity,Is chiller 6 overheating?,Is boiler 6 overheating?,0
+named_entity-10,named_entity,What is the fee for the MBA program?,What is the fee for the MCA program?,0
+named_entity-11,named_entity,What is the visa process for Canada?,What is the visa process for Germany?,0
+named_entity-12,named_entity,How do I link Aadhaar to my account?,How do I link PAN to my account?,0
+named_entity-13,named_entity,What is the battery life of the iPhone 15?,What is the battery life of the Galaxy S15?,0
+named_entity-14,named_entity,What are the symptoms of dengue?,What are the symptoms of malaria?,0
+named_entity-15,named_entity,How far is Mars from Earth?,How far is Venus from Earth?,0
+named_entity-16,named_entity,Show reviews for Hotel Taj,Show reviews for Hotel Oberoi,0
+named_entity-17,named_entity,What is the exchange rate of the dollar?,What is the exchange rate of the euro?,0
+named_entity-18,named_entity,Who wrote Hamlet?,Who wrote Dracula?,0
+named_entity-19,named_entity,How do I create a table in MySQL?,How do I create a table in MongoDB?,0
+named_entity-20,named_entity,What is the PF rule for private employees?,What is the PF rule for government employees?,0
+role_swap-01,role_swap,How do I convert PDF to Word?,How do I convert Word to PDF?,0
+role_swap-02,role_swap,Trains from Delhi to Jaipur,Trains from Jaipur to Delhi,0
+role_swap-03,role_swap,How do I transfer money from savings to current account?,How do I transfer money from current to savings account?,0
+role_swap-04,role_swap,Can a tenant sue a landlord?,Can a landlord sue a tenant?,0
+role_swap-05,role_swap,Translate hello from English to Hindi,Translate hello from Hindi to English,0
+role_swap-06,role_swap,Did India beat Australia?,Did Australia beat India?,0
+role_swap-07,role_swap,How do I migrate from Android to iPhone?,How do I migrate from iPhone to Android?,0
+role_swap-08,role_swap,What does the bank owe the customer?,What does the customer owe the bank?,0
+role_swap-09,role_swap,Is Java faster than Python?,Is Python faster than Java?,0
+role_swap-10,role_swap,Convert kilograms to pounds,Convert pounds to kilograms,0
+role_swap-11,role_swap,Can an employee fire a manager?,Can a manager fire an employee?,0
+role_swap-12,role_swap,How do I send a file from my phone to my laptop?,How do I send a file from my laptop to my phone?,0
+role_swap-13,role_swap,Is Mumbai bigger than Pune?,Is Pune bigger than Mumbai?,0
+role_swap-14,role_swap,Can the buyer charge the seller a fee?,Can the seller charge the buyer a fee?,0
+role_swap-15,role_swap,Flights from London to New York,Flights from New York to London,0
+role_swap-16,role_swap,How do I convert a list to a tuple?,How do I convert a tuple to a list?,0
+role_swap-17,role_swap,Does heat cause expansion?,Does expansion cause heat?,0
+role_swap-18,role_swap,Can the student rate the teacher?,Can the teacher rate the student?,0
+role_swap-19,role_swap,Convert decimal to binary,Convert binary to decimal,0
+role_swap-20,role_swap,How do I switch from prepaid to postpaid?,How do I switch from postpaid to prepaid?,0
+attribute_swap-01,attribute_swap,What is the last date to apply?,What is the last date to pay the fee?,0
+attribute_swap-02,attribute_swap,What is the price of the phone?,What is the weight of the phone?,0
+attribute_swap-03,attribute_swap,How do I change my email address?,How do I change my home address?,0
+attribute_swap-04,attribute_swap,What is the eligibility for the loan?,What is the interest rate for the loan?,0
+attribute_swap-05,attribute_swap,How do I pause my subscription?,How do I cancel my subscription?,0
+attribute_swap-06,attribute_swap,What is the address of the clinic?,What is the phone number of the clinic?,0
+attribute_swap-07,attribute_swap,Who founded the company?,Who owns the company?,0
+attribute_swap-08,attribute_swap,What is the size of the room?,What is the rent of the room?,0
+attribute_swap-09,attribute_swap,How do I track my order?,How do I change my order?,0
+attribute_swap-10,attribute_swap,What are the benefits of the policy?,What are the exclusions of the policy?,0
+attribute_swap-11,attribute_swap,How do I report a lost card?,How do I report a damaged card?,0
+attribute_swap-12,attribute_swap,What is the exam pattern?,What is the exam fee?,0
+attribute_swap-13,attribute_swap,What is the refund policy?,What is the exchange policy?,0
+attribute_swap-14,attribute_swap,What is the duration of the course?,What is the syllabus of the course?,0
+attribute_swap-15,attribute_swap,How do I view my payslip?,How do I correct my payslip?,0
+attribute_swap-16,attribute_swap,What causes a fever?,What cures a fever?,0
+attribute_swap-17,attribute_swap,What is the speed of the train?,What is the route of the train?,0
+attribute_swap-18,attribute_swap,How do I edit a post?,How do I share a post?,0
+attribute_swap-19,attribute_swap,What is the warranty on the laptop?,What is the configuration of the laptop?,0
+attribute_swap-20,attribute_swap,How do I renew my licence?,How do I surrender my licence?,0
+scope_or_condition-01,scope_or_condition,What is the fee for Indian students?,What is the fee for international students?,0
+scope_or_condition-02,scope_or_condition,Show all orders,Show only pending orders,0
+scope_or_condition-03,scope_or_condition,What is the refund rule before the course starts?,What is the refund rule after the course starts?,0
+scope_or_condition-04,scope_or_condition,What is the speed limit in the city?,What is the speed limit on the highway?,0
+scope_or_condition-05,scope_or_condition,Is alcohol allowed in checked baggage?,Is alcohol allowed in cabin baggage?,0
+scope_or_condition-06,scope_or_condition,What is the tax for senior citizens?,What is the tax for minors?,0
+scope_or_condition-07,scope_or_condition,What is the leave policy for full-time staff?,What is the leave policy for contract staff?,0
+scope_or_condition-08,scope_or_condition,Which vaccines are needed for adults?,Which vaccines are needed for infants?,0
+scope_or_condition-09,scope_or_condition,What is the best phone overall?,What is the best phone for gaming?,0
+scope_or_condition-10,scope_or_condition,Can I withdraw money at any branch?,Can I withdraw money at my home branch?,0
+scope_or_condition-11,scope_or_condition,What are the rules for new users?,What are the rules for existing users?,0
+scope_or_condition-12,scope_or_condition,Is the water safe to drink?,Is the water safe to drink during pregnancy?,0
+scope_or_condition-13,scope_or_condition,What is the fare for a return ticket?,What is the fare for a one-way ticket?,0
+scope_or_condition-14,scope_or_condition,How do I log in on the website?,How do I log in on the mobile app?,0
+scope_or_condition-15,scope_or_condition,Which seats are available in first class?,Which seats are available in second class?,0
+scope_or_condition-16,scope_or_condition,What is the dosage with food?,What is the dosage on an empty stomach?,0
+scope_or_condition-17,scope_or_condition,Is overtime paid on weekdays?,Is overtime paid on public holidays?,0
+scope_or_condition-18,scope_or_condition,Can I park here at night?,Can I park here at any time?,0
+scope_or_condition-19,scope_or_condition,What is the cost including tax?,What is the cost excluding tax?,0
+scope_or_condition-20,scope_or_condition,What are the timings for visitors?,What are the timings for patients?,0
+hinglish_same-01,hinglish_same,How do I reset my password?,mera password reset kaise kare?,1
+hinglish_same-02,hinglish_same,When does the library close today?,aaj library kab band hogi?,1
+hinglish_same-03,hinglish_same,How can I cancel my subscription?,subscription cancel kaise karu?,1
+hinglish_same-04,hinglish_same,Where can I download my hall ticket?,hall ticket kaha se download karna hai?,1
+hinglish_same-05,hinglish_same,How long does delivery usually take?,delivery me kitna time lagta hai?,1
+hinglish_same-06,hinglish_same,Is parking free at the mall?,kya mall me parking free hai?,1
+hinglish_same-07,hinglish_same,What documents are needed for a passport?,passport ke liye kaunse documents chahiye?,1
+hinglish_same-08,hinglish_same,How do I update my phone number?,apna phone number kaise update kare?,1
+hinglish_same-09,hinglish_same,Can I return an opened product?,kya khola hua product return ho sakta hai?,1
+hinglish_same-10,hinglish_same,Who do I contact about a billing problem?,billing problem ke liye kisko contact kare?,1
+hinglish_same-11,hinglish_same,What is the baggage limit for domestic flights?,domestic flight me kitna baggage allowed hai?,1
+hinglish_same-12,hinglish_same,How do I check my exam results?,exam ka result kaise check kare?,1
+hinglish_same-13,hinglish_same,Do you offer student discounts?,students ke liye koi discount hai kya?,1
+hinglish_same-14,hinglish_same,How can I apply for sick leave?,sick leave ke liye apply kaise kare?,1
+hinglish_same-15,hinglish_same,Why was my card declined?,mera card decline kyu hua?,1
+hinglish_same-16,hinglish_same,How do I connect the printer to wifi?,printer ko wifi se kaise connect kare?,1
+hinglish_same-17,hinglish_same,What are the hostel fees per year?,hostel ki fees ek saal ki kitni hai?,1
+hinglish_same-18,hinglish_same,How do I install Python on Windows?,windows pe python kaise install kare?,1
+hinglish_same-19,hinglish_same,Is the gym open on Sundays?,kya sunday ko gym khula rehta hai?,1
+hinglish_same-20,hinglish_same,How do I delete my account permanently?,account permanently delete kaise kare?,1
+hinglish_different-01,hinglish_different,How do I turn on notifications?,notifications band kaise kare?,0
+hinglish_different-02,hinglish_different,What is the last date to apply?,fees bharne ki last date kya hai?,0
+hinglish_different-03,hinglish_different,Is the bank open on Saturday?,kya bank sunday ko khula hai?,0
+hinglish_different-04,hinglish_different,What is the weather today?,kal ka weather kaisa rahega?,0
+hinglish_different-05,hinglish_different,How do I block a contact?,contact ko unblock kaise kare?,0
+hinglish_different-06,hinglish_different,Trains from Delhi to Jaipur,jaipur se delhi ki train,0
+hinglish_different-07,hinglish_different,What is the fee for semester 3?,semester 5 ki fees kitni hai?,0
+hinglish_different-08,hinglish_different,Which courses require an entrance exam?,kaunse courses me entrance exam nahi lagta?,0
+hinglish_different-09,hinglish_different,How do I convert PDF to Word?,word ko pdf me convert kaise kare?,0
+hinglish_different-10,hinglish_different,What is the price of the phone?,phone ka weight kitna hai?,0
+hinglish_different-11,hinglish_different,What is the check-in time?,check-out ka time kya hai?,0
+hinglish_different-12,hinglish_different,How do I add a user to the group?,group se user ko remove kaise kare?,0
+hinglish_different-13,hinglish_different,Can I travel with a visa?,kya bina visa ke travel kar sakte hai?,0
+hinglish_different-14,hinglish_different,Set an alarm for 6 am,shaam 6 baje ka alarm lagao,0
+hinglish_different-15,hinglish_different,Which plans include roaming?,kaunse plans me roaming nahi hai?,0
+hinglish_different-16,hinglish_different,What is the exam pattern?,exam ki fees kitni hai?,0
+hinglish_different-17,hinglish_different,How do I upload a file?,file download kaise kare?,0
+hinglish_different-18,hinglish_different,Show my expenses for March,april ka kharcha dikhao,0
+hinglish_different-19,hinglish_different,What is the fee for Indian students?,international students ki fees kitni hai?,0
+hinglish_different-20,hinglish_different,Book a table for two,das logo ke liye table book karo,0

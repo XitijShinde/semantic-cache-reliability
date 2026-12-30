@@ -1,0 +1,91 @@
+ds,model,seed,scorer,h@1,h@2,h@5,h@10
+banking,minilm,0,similarity,0.127625,0.3335,0.822125,1.0
+banking,minilm,0,cross-encoder,0.081875,0.164625,0.80075,1.0
+banking,minilm,0,similarity + guard,0.11425,0.29275,0.687625,0.7905
+banking,minilm,0,"learned, no cross-encoder",0.06825,0.342625,0.821375,1.0
+banking,minilm,0,learned verifier,0.30175,0.445375,0.8405,1.0
+banking,minilm,1,similarity,0.050125,0.225375,0.812875,1.0
+banking,minilm,1,cross-encoder,0.0025,0.095125,0.785125,1.0
+banking,minilm,1,similarity + guard,0.0445,0.139125,0.69375,0.79725
+banking,minilm,1,"learned, no cross-encoder",0.027,0.083625,0.807125,1.0
+banking,minilm,1,learned verifier,0.066,0.363875,0.83525,1.0
+banking,minilm,2,similarity,0.04275,0.294,0.801125,1.0
+banking,minilm,2,cross-encoder,0.001125,0.270875,0.807,1.0
+banking,minilm,2,similarity + guard,0.0405,0.142625,0.66875,0.789
+banking,minilm,2,"learned, no cross-encoder",0.034875,0.245,0.8055,1.0
+banking,minilm,2,learned verifier,0.151875,0.421125,0.83275,1.0
+banking,bge,0,similarity,0.163625,0.444375,0.8705,1.0
+banking,bge,0,cross-encoder,0.064375,0.163,0.864125,1.0
+banking,bge,0,similarity + guard,0.145875,0.40075,0.7205,0.812125
+banking,bge,0,"learned, no cross-encoder",0.1895,0.446125,0.874375,1.0
+banking,bge,0,learned verifier,0.20525,0.49525,0.88575,1.0
+banking,bge,1,similarity,0.146,0.350625,0.86325,1.0
+banking,bge,1,cross-encoder,0.0455,0.108375,0.839,1.0
+banking,bge,1,similarity + guard,0.13275,0.309625,0.726375,0.822125
+banking,bge,1,"learned, no cross-encoder",0.102375,0.327875,0.865,1.0
+banking,bge,1,learned verifier,0.20125,0.362125,0.871625,1.0
+banking,bge,2,similarity,0.07675,0.34525,0.85325,1.0
+banking,bge,2,cross-encoder,0.05525,0.141875,0.847875,1.0
+banking,bge,2,similarity + guard,0.0695,0.253375,0.707,0.816125
+banking,bge,2,"learned, no cross-encoder",0.05025,0.369125,0.853,1.0
+banking,bge,2,learned verifier,0.130875,0.433,0.86275,1.0
+clinc,minilm,0,similarity,0.382375,0.539625,0.750625,0.931375
+clinc,minilm,0,cross-encoder,0.0815,0.27275,0.736125,0.93
+clinc,minilm,0,similarity + guard,0.342875,0.4865,0.65675,0.78375
+clinc,minilm,0,"learned, no cross-encoder",0.25525,0.509375,0.79125,0.938
+clinc,minilm,0,learned verifier,0.241875,0.5145,0.78925,0.937875
+clinc,minilm,1,similarity,0.365875,0.496375,0.72125,0.90075
+clinc,minilm,1,cross-encoder,0.067375,0.322625,0.691,0.901
+clinc,minilm,1,similarity + guard,0.318875,0.457125,0.633875,0.765
+clinc,minilm,1,"learned, no cross-encoder",0.25775,0.48275,0.743375,0.91625
+clinc,minilm,1,learned verifier,0.213375,0.479125,0.74925,0.916625
+clinc,minilm,2,similarity,0.4055,0.558625,0.751375,0.9335
+clinc,minilm,2,cross-encoder,0.11325,0.19425,0.751625,0.9315
+clinc,minilm,2,similarity + guard,0.365875,0.496875,0.66525,0.792875
+clinc,minilm,2,"learned, no cross-encoder",0.338125,0.57075,0.795375,0.944625
+clinc,minilm,2,learned verifier,0.340375,0.5735,0.794375,0.94525
+clinc,bge,0,similarity,0.396,0.57,0.8355,0.978125
+clinc,bge,0,cross-encoder,0.118375,0.433125,0.819,0.9745
+clinc,bge,0,similarity + guard,0.363875,0.51575,0.723,0.827
+clinc,bge,0,"learned, no cross-encoder",0.26275,0.59075,0.855125,0.979125
+clinc,bge,0,learned verifier,0.289875,0.5815,0.853125,0.979125
+clinc,bge,1,similarity,0.33175,0.56325,0.815375,0.97175
+clinc,bge,1,cross-encoder,0.106875,0.37525,0.786,0.96875
+clinc,bge,1,similarity + guard,0.308625,0.514125,0.709125,0.8265
+clinc,bge,1,"learned, no cross-encoder",0.155125,0.557,0.84025,0.97325
+clinc,bge,1,learned verifier,0.203125,0.557375,0.840875,0.97325
+clinc,bge,2,similarity,0.43075,0.59525,0.835625,0.9815
+clinc,bge,2,cross-encoder,0.147875,0.49425,0.821375,0.980375
+clinc,bge,2,similarity + guard,0.3925,0.53375,0.72625,0.835375
+clinc,bge,2,"learned, no cross-encoder",0.379125,0.615,0.858,0.982625
+clinc,bge,2,learned verifier,0.3515,0.61375,0.860875,0.982625
+hwu,minilm,0,similarity,0.001125,0.001125,0.001125,0.02125
+hwu,minilm,0,cross-encoder,0.000125,0.000125,0.000125,0.0015
+hwu,minilm,0,similarity + guard,0.001125,0.001125,0.001125,0.01375
+hwu,minilm,0,"learned, no cross-encoder",0.001,0.001,0.001,0.0155
+hwu,minilm,0,learned verifier,0.001125,0.001125,0.001125,0.0155
+hwu,minilm,1,similarity,0.001875,0.001875,0.00375,0.013125
+hwu,minilm,1,cross-encoder,0.000875,0.000875,0.000875,0.001375
+hwu,minilm,1,similarity + guard,0.001875,0.001875,0.0035,0.01
+hwu,minilm,1,"learned, no cross-encoder",0.002625,0.002625,0.005875,0.021875
+hwu,minilm,1,learned verifier,0.00225,0.00225,0.005875,0.020375
+hwu,minilm,2,similarity,0.001,0.001,0.001,0.015
+hwu,minilm,2,cross-encoder,0.000125,0.000125,0.000125,0.000125
+hwu,minilm,2,similarity + guard,0.00075,0.00075,0.00075,0.010375
+hwu,minilm,2,"learned, no cross-encoder",0.0005,0.0005,0.00625,0.010625
+hwu,minilm,2,learned verifier,0.0005,0.0005,0.00575,0.01125
+hwu,bge,0,similarity,0.002375,0.002375,0.010125,0.017625
+hwu,bge,0,cross-encoder,0.00025,0.00025,0.00025,0.00025
+hwu,bge,0,similarity + guard,0.002125,0.002125,0.0075,0.01225
+hwu,bge,0,"learned, no cross-encoder",0.0005,0.0005,0.0005,0.016375
+hwu,bge,0,learned verifier,0.000625,0.000625,0.000625,0.0175
+hwu,bge,1,similarity,0.0015,0.0015,0.0015,0.02525
+hwu,bge,1,cross-encoder,0.000875,0.000875,0.000875,0.0015
+hwu,bge,1,similarity + guard,0.001375,0.001375,0.001375,0.01125
+hwu,bge,1,"learned, no cross-encoder",0.005125,0.005125,0.006,0.0075
+hwu,bge,1,learned verifier,0.005125,0.005125,0.006125,0.0075
+hwu,bge,2,similarity,0.001375,0.001375,0.001375,0.03125
+hwu,bge,2,cross-encoder,0.00025,0.00025,0.00025,0.00025
+hwu,bge,2,similarity + guard,0.00125,0.00125,0.00125,0.014125
+hwu,bge,2,"learned, no cross-encoder",0.000625,0.000625,0.000625,0.00125
+hwu,bge,2,learned verifier,0.000625,0.000625,0.000625,0.001375

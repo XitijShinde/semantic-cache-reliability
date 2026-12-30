@@ -1,0 +1,2869 @@
+ds,scorer,h,w
+banking,similarity,0.005,0.0
+banking,similarity,0.01,0.0
+banking,similarity,0.015,0.0
+banking,similarity,0.02,0.0
+banking,similarity,0.025,0.0
+banking,similarity,0.03,0.0
+banking,similarity,0.035,0.0
+banking,similarity,0.04,0.00625
+banking,similarity,0.045,0.0083333333333333
+banking,similarity,0.05,0.0075
+banking,similarity,0.055,0.009090909090909
+banking,similarity,0.06,0.0104166666666666
+banking,similarity,0.065,0.0134615384615384
+banking,similarity,0.07,0.0125
+banking,similarity,0.075,0.0116666666666666
+banking,similarity,0.08,0.0109375
+banking,similarity,0.085,0.0102941176470588
+banking,similarity,0.09,0.0125
+banking,similarity,0.095,0.0118421052631578
+banking,similarity,0.1,0.01125
+banking,similarity,0.105,0.0107142857142857
+banking,similarity,0.11,0.0102272727272727
+banking,similarity,0.115,0.0097826086956521
+banking,similarity,0.12,0.009375
+banking,similarity,0.125,0.009
+banking,similarity,0.13,0.0115384615384615
+banking,similarity,0.135,0.012037037037037
+banking,similarity,0.14,0.0116071428571428
+banking,similarity,0.145,0.0120689655172413
+banking,similarity,0.15,0.0133333333333333
+banking,similarity,0.155,0.0129032258064516
+banking,similarity,0.16,0.0140625
+banking,similarity,0.165,0.0136363636363636
+banking,similarity,0.17,0.0147058823529411
+banking,similarity,0.175,0.015
+banking,similarity,0.18,0.0152777777777777
+banking,similarity,0.185,0.0148648648648648
+banking,similarity,0.19,0.0151315789473684
+banking,similarity,0.195,0.016025641025641
+banking,similarity,0.2,0.0175
+banking,similarity,0.205,0.0170731707317073
+banking,similarity,0.21,0.0166666666666666
+banking,similarity,0.215,0.016860465116279
+banking,similarity,0.22,0.0164772727272727
+banking,similarity,0.225,0.0172222222222222
+banking,similarity,0.23,0.0190217391304347
+banking,similarity,0.235,0.0186170212765957
+banking,similarity,0.24,0.01875
+banking,similarity,0.245,0.0183673469387755
+banking,similarity,0.25,0.019
+banking,similarity,0.255,0.0191176470588235
+banking,similarity,0.26,0.01875
+banking,similarity,0.265,0.0188679245283018
+banking,similarity,0.27,0.0185185185185185
+banking,similarity,0.275,0.0181818181818181
+banking,similarity,0.28,0.01875
+banking,similarity,0.285,0.0184210526315789
+banking,similarity,0.29,0.0185344827586206
+banking,similarity,0.295,0.0190677966101694
+banking,similarity,0.3,0.01875
+banking,similarity,0.305,0.0188524590163934
+banking,similarity,0.31,0.0193548387096774
+banking,similarity,0.315,0.0194444444444444
+banking,similarity,0.32,0.019921875
+banking,similarity,0.325,0.0196153846153846
+banking,similarity,0.33,0.0193181818181818
+banking,similarity,0.335,0.0205223880597014
+banking,similarity,0.34,0.0209558823529411
+banking,similarity,0.345,0.0206521739130434
+banking,similarity,0.35,0.0203571428571428
+banking,similarity,0.355,0.0204225352112676
+banking,similarity,0.36,0.0201388888888888
+banking,similarity,0.365,0.0208904109589041
+banking,similarity,0.37,0.0212837837837837
+banking,similarity,0.375,0.0216666666666666
+banking,similarity,0.38,0.0213815789473684
+banking,similarity,0.385,0.0214285714285714
+banking,similarity,0.39,0.0211538461538461
+banking,similarity,0.395,0.0212025316455696
+banking,similarity,0.4,0.02125
+banking,similarity,0.405,0.0209876543209876
+banking,similarity,0.41,0.0207317073170731
+banking,similarity,0.415,0.0216867469879518
+banking,similarity,0.42,0.0223214285714285
+banking,similarity,0.425,0.0220588235294117
+banking,similarity,0.43,0.0220930232558139
+banking,similarity,0.435,0.0218390804597701
+banking,similarity,0.44,0.021875
+banking,similarity,0.445,0.021629213483146
+banking,similarity,0.45,0.0216666666666666
+banking,similarity,0.455,0.0225274725274725
+banking,similarity,0.46,0.0222826086956521
+banking,similarity,0.465,0.0223118279569892
+banking,similarity,0.47,0.0220744680851063
+banking,similarity,0.475,0.0221052631578947
+banking,similarity,0.48,0.021875
+banking,similarity,0.485,0.0229381443298969
+banking,similarity,0.49,0.0237244897959183
+banking,similarity,0.495,0.0237373737373737
+banking,similarity,0.5,0.024
+banking,similarity,0.505,0.024009900990099
+banking,similarity,0.51,0.0245098039215686
+banking,similarity,0.515,0.025
+banking,similarity,0.52,0.0259615384615384
+banking,similarity,0.525,0.0261904761904761
+banking,similarity,0.53,0.0264150943396226
+banking,similarity,0.535,0.0268691588785046
+banking,similarity,0.54,0.0275462962962962
+banking,similarity,0.545,0.0279816513761467
+banking,similarity,0.55,0.0286363636363636
+banking,similarity,0.555,0.0292792792792792
+banking,similarity,0.56,0.0290178571428571
+banking,similarity,0.565,0.0287610619469026
+banking,similarity,0.57,0.0289473684210526
+banking,similarity,0.575,0.0291304347826086
+banking,similarity,0.58,0.0297413793103448
+banking,similarity,0.585,0.0303418803418803
+banking,similarity,0.59,0.0302966101694915
+banking,similarity,0.595,0.0310924369747899
+banking,similarity,0.6,0.03125
+banking,similarity,0.605,0.0320247933884297
+banking,similarity,0.61,0.0321721311475409
+banking,similarity,0.615,0.032520325203252
+banking,similarity,0.62,0.0328629032258064
+banking,similarity,0.625,0.0326
+banking,similarity,0.63,0.0325396825396825
+banking,similarity,0.635,0.0328740157480315
+banking,similarity,0.64,0.0326171875
+banking,similarity,0.645,0.0331395348837209
+banking,similarity,0.65,0.0336538461538461
+banking,similarity,0.655,0.0339694656488549
+banking,similarity,0.66,0.034090909090909
+banking,similarity,0.665,0.0349624060150375
+banking,similarity,0.67,0.0354477611940298
+banking,similarity,0.675,0.0361111111111111
+banking,similarity,0.68,0.0369485294117647
+banking,similarity,0.685,0.0375912408759124
+banking,similarity,0.69,0.0380434782608695
+banking,similarity,0.695,0.0384892086330935
+banking,similarity,0.7,0.03875
+banking,similarity,0.705,0.0395390070921985
+banking,similarity,0.71,0.0399647887323943
+banking,similarity,0.715,0.0402097902097902
+banking,similarity,0.72,0.040625
+banking,similarity,0.725,0.0413793103448275
+banking,similarity,0.73,0.0412671232876712
+banking,similarity,0.735,0.0413265306122449
+banking,similarity,0.74,0.041554054054054
+banking,similarity,0.745,0.0421140939597315
+banking,similarity,0.75,0.0428333333333333
+banking,similarity,0.755,0.0437086092715231
+banking,similarity,0.76,0.044078947368421
+banking,similarity,0.765,0.0446078431372549
+banking,similarity,0.77,0.0444805194805194
+banking,similarity,0.775,0.0451612903225806
+banking,similarity,0.78,0.0456730769230769
+banking,similarity,0.785,0.0453821656050955
+banking,similarity,0.79,0.045886075949367
+banking,similarity,0.795,0.0460691823899371
+banking,similarity,0.8,0.04671875
+banking,similarity,0.805,0.0473602484472049
+banking,similarity,0.81,0.0486111111111111
+banking,similarity,0.815,0.0492331288343558
+banking,similarity,0.82,0.0495426829268292
+banking,similarity,0.825,0.0506060606060606
+banking,similarity,0.83,0.0515060240963855
+banking,similarity,0.835,0.0516467065868263
+banking,similarity,0.84,0.0529761904761904
+banking,similarity,0.845,0.053698224852071
+banking,similarity,0.85,0.0548529411764705
+banking,similarity,0.855,0.0559941520467836
+banking,similarity,0.86,0.0565406976744186
+banking,similarity,0.865,0.0578034682080924
+banking,similarity,0.87,0.0583333333333333
+banking,similarity,0.875,0.059
+banking,similarity,0.88,0.0603693181818181
+banking,similarity,0.885,0.0614406779661017
+banking,similarity,0.89,0.0620786516853932
+banking,similarity,0.895,0.0634078212290502
+banking,similarity,0.9,0.0640277777777777
+banking,similarity,0.905,0.0654696132596685
+banking,similarity,0.91,0.0664835164835164
+banking,similarity,0.915,0.0668032786885245
+banking,similarity,0.92,0.067391304347826
+banking,similarity,0.925,0.0685135135135135
+banking,similarity,0.93,0.0692204301075268
+banking,similarity,0.935,0.0699197860962566
+banking,similarity,0.94,0.0710106382978723
+banking,similarity,0.945,0.0727513227513227
+banking,similarity,0.95,0.0730263157894736
+banking,similarity,0.955,0.0738219895287958
+banking,similarity,0.96,0.07578125
+banking,similarity,0.965,0.0766839378238342
+banking,similarity,0.97,0.0775773195876288
+banking,similarity,0.975,0.0785897435897435
+banking,similarity,0.98,0.080484693877551
+banking,similarity,0.985,0.0817258883248731
+banking,similarity,0.99,0.0838383838383838
+banking,similarity,0.995,0.0850502512562814
+banking,similarity,1.0,0.086625
+banking,cross-encoder,0.005,0.05
+banking,cross-encoder,0.01,0.025
+banking,cross-encoder,0.015,0.0166666666666666
+banking,cross-encoder,0.02,0.01875
+banking,cross-encoder,0.025,0.015
+banking,cross-encoder,0.03,0.0166666666666666
+banking,cross-encoder,0.035,0.0142857142857142
+banking,cross-encoder,0.04,0.0125
+banking,cross-encoder,0.045,0.0111111111111111
+banking,cross-encoder,0.05,0.01
+banking,cross-encoder,0.055,0.0113636363636363
+banking,cross-encoder,0.06,0.0104166666666666
+banking,cross-encoder,0.065,0.0096153846153846
+banking,cross-encoder,0.07,0.0107142857142857
+banking,cross-encoder,0.075,0.01
+banking,cross-encoder,0.08,0.009375
+banking,cross-encoder,0.085,0.0117647058823529
+banking,cross-encoder,0.09,0.0125
+banking,cross-encoder,0.095,0.0144736842105263
+banking,cross-encoder,0.1,0.01625
+banking,cross-encoder,0.105,0.0178571428571428
+banking,cross-encoder,0.11,0.0170454545454545
+banking,cross-encoder,0.115,0.0195652173913043
+banking,cross-encoder,0.12,0.01875
+banking,cross-encoder,0.125,0.019
+banking,cross-encoder,0.13,0.0182692307692307
+banking,cross-encoder,0.135,0.0175925925925925
+banking,cross-encoder,0.14,0.0205357142857142
+banking,cross-encoder,0.145,0.0206896551724137
+banking,cross-encoder,0.15,0.0208333333333333
+banking,cross-encoder,0.155,0.0201612903225806
+banking,cross-encoder,0.16,0.01953125
+banking,cross-encoder,0.165,0.0212121212121212
+banking,cross-encoder,0.17,0.0220588235294117
+banking,cross-encoder,0.175,0.0214285714285714
+banking,cross-encoder,0.18,0.0222222222222222
+banking,cross-encoder,0.185,0.0222972972972973
+banking,cross-encoder,0.19,0.0230263157894736
+banking,cross-encoder,0.195,0.023076923076923
+banking,cross-encoder,0.2,0.02375
+banking,cross-encoder,0.205,0.023780487804878
+banking,cross-encoder,0.21,0.0238095238095238
+banking,cross-encoder,0.215,0.0238372093023255
+banking,cross-encoder,0.22,0.0232954545454545
+banking,cross-encoder,0.225,0.0233333333333333
+banking,cross-encoder,0.23,0.0228260869565217
+banking,cross-encoder,0.235,0.0228723404255319
+banking,cross-encoder,0.24,0.0234375
+banking,cross-encoder,0.245,0.0239795918367346
+banking,cross-encoder,0.25,0.0235
+banking,cross-encoder,0.255,0.0230392156862745
+banking,cross-encoder,0.26,0.0225961538461538
+banking,cross-encoder,0.265,0.0221698113207547
+banking,cross-encoder,0.27,0.0217592592592592
+banking,cross-encoder,0.275,0.0218181818181818
+banking,cross-encoder,0.28,0.0223214285714285
+banking,cross-encoder,0.285,0.0223684210526315
+banking,cross-encoder,0.29,0.0219827586206896
+banking,cross-encoder,0.295,0.022457627118644
+banking,cross-encoder,0.3,0.0220833333333333
+banking,cross-encoder,0.305,0.0217213114754098
+banking,cross-encoder,0.31,0.0221774193548387
+banking,cross-encoder,0.315,0.0218253968253968
+banking,cross-encoder,0.32,0.021875
+banking,cross-encoder,0.325,0.0226923076923076
+banking,cross-encoder,0.33,0.0246212121212121
+banking,cross-encoder,0.335,0.0246268656716417
+banking,cross-encoder,0.34,0.0246323529411764
+banking,cross-encoder,0.345,0.0242753623188405
+banking,cross-encoder,0.35,0.025
+banking,cross-encoder,0.355,0.025
+banking,cross-encoder,0.36,0.0256944444444444
+banking,cross-encoder,0.365,0.0263698630136986
+banking,cross-encoder,0.37,0.0260135135135135
+banking,cross-encoder,0.375,0.026
+banking,cross-encoder,0.38,0.0263157894736842
+banking,cross-encoder,0.385,0.0266233766233766
+banking,cross-encoder,0.39,0.0269230769230769
+banking,cross-encoder,0.395,0.0275316455696202
+banking,cross-encoder,0.4,0.0278125
+banking,cross-encoder,0.405,0.0280864197530864
+banking,cross-encoder,0.41,0.0286585365853658
+banking,cross-encoder,0.415,0.0283132530120481
+banking,cross-encoder,0.42,0.0288690476190476
+banking,cross-encoder,0.425,0.0288235294117647
+banking,cross-encoder,0.43,0.029360465116279
+banking,cross-encoder,0.435,0.0290229885057471
+banking,cross-encoder,0.44,0.0292613636363636
+banking,cross-encoder,0.445,0.0292134831460674
+banking,cross-encoder,0.45,0.0294444444444444
+banking,cross-encoder,0.455,0.0291208791208791
+banking,cross-encoder,0.46,0.0293478260869565
+banking,cross-encoder,0.465,0.0295698924731182
+banking,cross-encoder,0.47,0.0305851063829787
+banking,cross-encoder,0.475,0.0305263157894736
+banking,cross-encoder,0.48,0.0309895833333333
+banking,cross-encoder,0.485,0.0311855670103092
+banking,cross-encoder,0.49,0.0311224489795918
+banking,cross-encoder,0.495,0.031060606060606
+banking,cross-encoder,0.5,0.0315
+banking,cross-encoder,0.505,0.0311881188118811
+banking,cross-encoder,0.51,0.0311274509803921
+banking,cross-encoder,0.515,0.0317961165048543
+banking,cross-encoder,0.52,0.0319711538461538
+banking,cross-encoder,0.525,0.0328571428571428
+banking,cross-encoder,0.53,0.033254716981132
+banking,cross-encoder,0.535,0.0331775700934579
+banking,cross-encoder,0.54,0.0331018518518518
+banking,cross-encoder,0.545,0.0332568807339449
+banking,cross-encoder,0.55,0.0331818181818181
+banking,cross-encoder,0.555,0.0333333333333333
+banking,cross-encoder,0.56,0.0332589285714285
+banking,cross-encoder,0.565,0.0331858407079646
+banking,cross-encoder,0.57,0.0333333333333333
+banking,cross-encoder,0.575,0.0343478260869565
+banking,cross-encoder,0.58,0.0344827586206896
+banking,cross-encoder,0.585,0.0346153846153846
+banking,cross-encoder,0.59,0.034957627118644
+banking,cross-encoder,0.595,0.0352941176470588
+banking,cross-encoder,0.6,0.035
+banking,cross-encoder,0.605,0.0349173553719008
+banking,cross-encoder,0.61,0.0352459016393442
+banking,cross-encoder,0.615,0.0353658536585365
+banking,cross-encoder,0.62,0.0356854838709677
+banking,cross-encoder,0.625,0.0358
+banking,cross-encoder,0.63,0.0361111111111111
+banking,cross-encoder,0.635,0.0364173228346456
+banking,cross-encoder,0.64,0.037109375
+banking,cross-encoder,0.645,0.037984496124031
+banking,cross-encoder,0.65,0.0386538461538461
+banking,cross-encoder,0.655,0.0391221374045801
+banking,cross-encoder,0.66,0.0392045454545454
+banking,cross-encoder,0.665,0.0390977443609022
+banking,cross-encoder,0.67,0.0395522388059701
+banking,cross-encoder,0.675,0.0398148148148148
+banking,cross-encoder,0.68,0.0398897058823529
+banking,cross-encoder,0.685,0.0408759124087591
+banking,cross-encoder,0.69,0.0411231884057971
+banking,cross-encoder,0.695,0.0413669064748201
+banking,cross-encoder,0.7,0.0417857142857142
+banking,cross-encoder,0.705,0.0423758865248226
+banking,cross-encoder,0.71,0.0426056338028169
+banking,cross-encoder,0.715,0.0426573426573426
+banking,cross-encoder,0.72,0.0430555555555555
+banking,cross-encoder,0.725,0.0432758620689655
+banking,cross-encoder,0.73,0.0438356164383561
+banking,cross-encoder,0.735,0.0442176870748299
+banking,cross-encoder,0.74,0.0447635135135135
+banking,cross-encoder,0.745,0.0447986577181208
+banking,cross-encoder,0.75,0.045
+banking,cross-encoder,0.755,0.0458609271523178
+banking,cross-encoder,0.76,0.0460526315789473
+banking,cross-encoder,0.765,0.0462418300653594
+banking,cross-encoder,0.77,0.046590909090909
+banking,cross-encoder,0.775,0.0470967741935483
+banking,cross-encoder,0.78,0.0479166666666666
+banking,cross-encoder,0.785,0.0482484076433121
+banking,cross-encoder,0.79,0.0485759493670886
+banking,cross-encoder,0.795,0.0490566037735849
+banking,cross-encoder,0.8,0.04984375
+banking,cross-encoder,0.805,0.0506211180124223
+banking,cross-encoder,0.81,0.0515432098765432
+banking,cross-encoder,0.815,0.0516871165644171
+banking,cross-encoder,0.82,0.0521341463414634
+banking,cross-encoder,0.825,0.0525757575757575
+banking,cross-encoder,0.83,0.053012048192771
+banking,cross-encoder,0.835,0.0531437125748503
+banking,cross-encoder,0.84,0.0540178571428571
+banking,cross-encoder,0.845,0.054585798816568
+banking,cross-encoder,0.85,0.0551470588235294
+banking,cross-encoder,0.855,0.0554093567251462
+banking,cross-encoder,0.86,0.0563953488372093
+banking,cross-encoder,0.865,0.0569364161849711
+banking,cross-encoder,0.87,0.0577586206896551
+banking,cross-encoder,0.875,0.0585714285714285
+banking,cross-encoder,0.88,0.059090909090909
+banking,cross-encoder,0.885,0.0596045197740113
+banking,cross-encoder,0.89,0.060814606741573
+banking,cross-encoder,0.895,0.0613128491620111
+banking,cross-encoder,0.9,0.0618055555555555
+banking,cross-encoder,0.905,0.062292817679558
+banking,cross-encoder,0.91,0.0633241758241758
+banking,cross-encoder,0.915,0.0650273224043715
+banking,cross-encoder,0.92,0.064945652173913
+banking,cross-encoder,0.925,0.0656756756756756
+banking,cross-encoder,0.93,0.0659946236559139
+banking,cross-encoder,0.935,0.0672459893048128
+banking,cross-encoder,0.94,0.0688829787234042
+banking,cross-encoder,0.945,0.0695767195767195
+banking,cross-encoder,0.95,0.0709210526315789
+banking,cross-encoder,0.955,0.0722513089005235
+banking,cross-encoder,0.96,0.0733072916666666
+banking,cross-encoder,0.965,0.0746113989637305
+banking,cross-encoder,0.97,0.0755154639175257
+banking,cross-encoder,0.975,0.077051282051282
+banking,cross-encoder,0.98,0.0785714285714285
+banking,cross-encoder,0.985,0.0802030456852791
+banking,cross-encoder,0.99,0.0819444444444444
+banking,cross-encoder,0.995,0.0839195979899497
+banking,cross-encoder,1.0,0.086625
+banking,"learned, no cross-encoder",0.005,0.025
+banking,"learned, no cross-encoder",0.01,0.025
+banking,"learned, no cross-encoder",0.015,0.0166666666666666
+banking,"learned, no cross-encoder",0.02,0.0125
+banking,"learned, no cross-encoder",0.025,0.01
+banking,"learned, no cross-encoder",0.03,0.0083333333333333
+banking,"learned, no cross-encoder",0.035,0.0071428571428571
+banking,"learned, no cross-encoder",0.04,0.00625
+banking,"learned, no cross-encoder",0.045,0.0083333333333333
+banking,"learned, no cross-encoder",0.05,0.0075
+banking,"learned, no cross-encoder",0.055,0.0113636363636363
+banking,"learned, no cross-encoder",0.06,0.0104166666666666
+banking,"learned, no cross-encoder",0.065,0.0096153846153846
+banking,"learned, no cross-encoder",0.07,0.0107142857142857
+banking,"learned, no cross-encoder",0.075,0.0133333333333333
+banking,"learned, no cross-encoder",0.08,0.0140625
+banking,"learned, no cross-encoder",0.085,0.0147058823529411
+banking,"learned, no cross-encoder",0.09,0.0138888888888888
+banking,"learned, no cross-encoder",0.095,0.0131578947368421
+banking,"learned, no cross-encoder",0.1,0.01375
+banking,"learned, no cross-encoder",0.105,0.0142857142857142
+banking,"learned, no cross-encoder",0.11,0.0147727272727272
+banking,"learned, no cross-encoder",0.115,0.0152173913043478
+banking,"learned, no cross-encoder",0.12,0.0145833333333333
+banking,"learned, no cross-encoder",0.125,0.015
+banking,"learned, no cross-encoder",0.13,0.0144230769230769
+banking,"learned, no cross-encoder",0.135,0.0148148148148148
+banking,"learned, no cross-encoder",0.14,0.0142857142857142
+banking,"learned, no cross-encoder",0.145,0.0137931034482758
+banking,"learned, no cross-encoder",0.15,0.0141666666666666
+banking,"learned, no cross-encoder",0.155,0.0137096774193548
+banking,"learned, no cross-encoder",0.16,0.01484375
+banking,"learned, no cross-encoder",0.165,0.0143939393939393
+banking,"learned, no cross-encoder",0.17,0.0147058823529411
+banking,"learned, no cross-encoder",0.175,0.015
+banking,"learned, no cross-encoder",0.18,0.0159722222222222
+banking,"learned, no cross-encoder",0.185,0.0162162162162162
+banking,"learned, no cross-encoder",0.19,0.0164473684210526
+banking,"learned, no cross-encoder",0.195,0.0166666666666666
+banking,"learned, no cross-encoder",0.2,0.016875
+banking,"learned, no cross-encoder",0.205,0.0170731707317073
+banking,"learned, no cross-encoder",0.21,0.0166666666666666
+banking,"learned, no cross-encoder",0.215,0.0162790697674418
+banking,"learned, no cross-encoder",0.22,0.0170454545454545
+banking,"learned, no cross-encoder",0.225,0.0166666666666666
+banking,"learned, no cross-encoder",0.23,0.0163043478260869
+banking,"learned, no cross-encoder",0.235,0.0159574468085106
+banking,"learned, no cross-encoder",0.24,0.015625
+banking,"learned, no cross-encoder",0.245,0.0163265306122449
+banking,"learned, no cross-encoder",0.25,0.0165
+banking,"learned, no cross-encoder",0.255,0.0166666666666666
+banking,"learned, no cross-encoder",0.26,0.0163461538461538
+banking,"learned, no cross-encoder",0.265,0.0160377358490566
+banking,"learned, no cross-encoder",0.27,0.0162037037037037
+banking,"learned, no cross-encoder",0.275,0.0159090909090909
+banking,"learned, no cross-encoder",0.28,0.015625
+banking,"learned, no cross-encoder",0.285,0.0157894736842105
+banking,"learned, no cross-encoder",0.29,0.0168103448275862
+banking,"learned, no cross-encoder",0.295,0.0173728813559322
+banking,"learned, no cross-encoder",0.3,0.0175
+banking,"learned, no cross-encoder",0.305,0.0176229508196721
+banking,"learned, no cross-encoder",0.31,0.0173387096774193
+banking,"learned, no cross-encoder",0.315,0.017063492063492
+banking,"learned, no cross-encoder",0.32,0.01796875
+banking,"learned, no cross-encoder",0.325,0.0188461538461538
+banking,"learned, no cross-encoder",0.33,0.0189393939393939
+banking,"learned, no cross-encoder",0.335,0.019776119402985
+banking,"learned, no cross-encoder",0.34,0.019485294117647
+banking,"learned, no cross-encoder",0.345,0.0206521739130434
+banking,"learned, no cross-encoder",0.35,0.0210714285714285
+banking,"learned, no cross-encoder",0.355,0.0207746478873239
+banking,"learned, no cross-encoder",0.36,0.0211805555555555
+banking,"learned, no cross-encoder",0.365,0.0208904109589041
+banking,"learned, no cross-encoder",0.37,0.0209459459459459
+banking,"learned, no cross-encoder",0.375,0.0213333333333333
+banking,"learned, no cross-encoder",0.38,0.0213815789473684
+banking,"learned, no cross-encoder",0.385,0.0214285714285714
+banking,"learned, no cross-encoder",0.39,0.0214743589743589
+banking,"learned, no cross-encoder",0.395,0.0215189873417721
+banking,"learned, no cross-encoder",0.4,0.02125
+banking,"learned, no cross-encoder",0.405,0.0209876543209876
+banking,"learned, no cross-encoder",0.41,0.0210365853658536
+banking,"learned, no cross-encoder",0.415,0.0207831325301204
+banking,"learned, no cross-encoder",0.42,0.0205357142857142
+banking,"learned, no cross-encoder",0.425,0.0202941176470588
+banking,"learned, no cross-encoder",0.43,0.0203488372093023
+banking,"learned, no cross-encoder",0.435,0.0204022988505747
+banking,"learned, no cross-encoder",0.44,0.0204545454545454
+banking,"learned, no cross-encoder",0.445,0.020505617977528
+banking,"learned, no cross-encoder",0.45,0.0202777777777777
+banking,"learned, no cross-encoder",0.455,0.0214285714285714
+banking,"learned, no cross-encoder",0.46,0.0225543478260869
+banking,"learned, no cross-encoder",0.465,0.0225806451612903
+banking,"learned, no cross-encoder",0.47,0.0231382978723404
+banking,"learned, no cross-encoder",0.475,0.0234210526315789
+banking,"learned, no cross-encoder",0.48,0.0244791666666666
+banking,"learned, no cross-encoder",0.485,0.0244845360824742
+banking,"learned, no cross-encoder",0.49,0.0252551020408163
+banking,"learned, no cross-encoder",0.495,0.0255050505050505
+banking,"learned, no cross-encoder",0.5,0.0255
+banking,"learned, no cross-encoder",0.505,0.0259900990099009
+banking,"learned, no cross-encoder",0.51,0.0262254901960784
+banking,"learned, no cross-encoder",0.515,0.0262135922330097
+banking,"learned, no cross-encoder",0.52,0.026201923076923
+banking,"learned, no cross-encoder",0.525,0.0264285714285714
+banking,"learned, no cross-encoder",0.53,0.0261792452830188
+banking,"learned, no cross-encoder",0.535,0.0261682242990654
+banking,"learned, no cross-encoder",0.54,0.0261574074074074
+banking,"learned, no cross-encoder",0.545,0.0268348623853211
+banking,"learned, no cross-encoder",0.55,0.026590909090909
+banking,"learned, no cross-encoder",0.555,0.0268018018018018
+banking,"learned, no cross-encoder",0.56,0.0267857142857142
+banking,"learned, no cross-encoder",0.565,0.0269911504424778
+banking,"learned, no cross-encoder",0.57,0.0269736842105263
+banking,"learned, no cross-encoder",0.575,0.0271739130434782
+banking,"learned, no cross-encoder",0.58,0.027801724137931
+banking,"learned, no cross-encoder",0.585,0.0282051282051282
+banking,"learned, no cross-encoder",0.59,0.0286016949152542
+banking,"learned, no cross-encoder",0.595,0.0289915966386554
+banking,"learned, no cross-encoder",0.6,0.029375
+banking,"learned, no cross-encoder",0.605,0.0293388429752066
+banking,"learned, no cross-encoder",0.61,0.0301229508196721
+banking,"learned, no cross-encoder",0.615,0.0300813008130081
+banking,"learned, no cross-encoder",0.62,0.0308467741935483
+banking,"learned, no cross-encoder",0.625,0.0312
+banking,"learned, no cross-encoder",0.63,0.0313492063492063
+banking,"learned, no cross-encoder",0.635,0.0318897637795275
+banking,"learned, no cross-encoder",0.64,0.032421875
+banking,"learned, no cross-encoder",0.645,0.0337209302325581
+banking,"learned, no cross-encoder",0.65,0.0338461538461538
+banking,"learned, no cross-encoder",0.655,0.0341603053435114
+banking,"learned, no cross-encoder",0.66,0.034090909090909
+banking,"learned, no cross-encoder",0.665,0.0349624060150375
+banking,"learned, no cross-encoder",0.67,0.0356343283582089
+banking,"learned, no cross-encoder",0.675,0.0357407407407407
+banking,"learned, no cross-encoder",0.68,0.0362132352941176
+banking,"learned, no cross-encoder",0.685,0.0364963503649635
+banking,"learned, no cross-encoder",0.69,0.0364130434782608
+banking,"learned, no cross-encoder",0.695,0.037410071942446
+banking,"learned, no cross-encoder",0.7,0.0373214285714285
+banking,"learned, no cross-encoder",0.705,0.0375886524822695
+banking,"learned, no cross-encoder",0.71,0.0378521126760563
+banking,"learned, no cross-encoder",0.715,0.0377622377622377
+banking,"learned, no cross-encoder",0.72,0.0388888888888888
+banking,"learned, no cross-encoder",0.725,0.0394827586206896
+banking,"learned, no cross-encoder",0.73,0.0397260273972602
+banking,"learned, no cross-encoder",0.735,0.0397959183673469
+banking,"learned, no cross-encoder",0.74,0.0398648648648648
+banking,"learned, no cross-encoder",0.745,0.0404362416107382
+banking,"learned, no cross-encoder",0.75,0.0408333333333333
+banking,"learned, no cross-encoder",0.755,0.041887417218543
+banking,"learned, no cross-encoder",0.76,0.0424342105263157
+banking,"learned, no cross-encoder",0.765,0.0429738562091503
+banking,"learned, no cross-encoder",0.77,0.0431818181818181
+banking,"learned, no cross-encoder",0.775,0.0437096774193548
+banking,"learned, no cross-encoder",0.78,0.0447115384615384
+banking,"learned, no cross-encoder",0.785,0.0450636942675159
+banking,"learned, no cross-encoder",0.79,0.0454113924050632
+banking,"learned, no cross-encoder",0.795,0.0459119496855345
+banking,"learned, no cross-encoder",0.8,0.046875
+banking,"learned, no cross-encoder",0.805,0.0473602484472049
+banking,"learned, no cross-encoder",0.81,0.0483024691358024
+banking,"learned, no cross-encoder",0.815,0.0492331288343558
+banking,"learned, no cross-encoder",0.82,0.049390243902439
+banking,"learned, no cross-encoder",0.825,0.051060606060606
+banking,"learned, no cross-encoder",0.83,0.0513554216867469
+banking,"learned, no cross-encoder",0.835,0.0517964071856287
+banking,"learned, no cross-encoder",0.84,0.0526785714285714
+banking,"learned, no cross-encoder",0.845,0.0534023668639053
+banking,"learned, no cross-encoder",0.85,0.0544117647058823
+banking,"learned, no cross-encoder",0.855,0.0551169590643274
+banking,"learned, no cross-encoder",0.86,0.055813953488372
+banking,"learned, no cross-encoder",0.865,0.0566473988439306
+banking,"learned, no cross-encoder",0.87,0.0573275862068965
+banking,"learned, no cross-encoder",0.875,0.0582857142857142
+banking,"learned, no cross-encoder",0.88,0.0592329545454545
+banking,"learned, no cross-encoder",0.885,0.0603107344632768
+banking,"learned, no cross-encoder",0.89,0.0617977528089887
+banking,"learned, no cross-encoder",0.895,0.0627094972067039
+banking,"learned, no cross-encoder",0.9,0.0631944444444444
+banking,"learned, no cross-encoder",0.905,0.0633977900552486
+banking,"learned, no cross-encoder",0.91,0.0648351648351648
+banking,"learned, no cross-encoder",0.915,0.0657103825136612
+banking,"learned, no cross-encoder",0.92,0.0668478260869565
+banking,"learned, no cross-encoder",0.925,0.0679729729729729
+banking,"learned, no cross-encoder",0.93,0.0681451612903225
+banking,"learned, no cross-encoder",0.935,0.0699197860962566
+banking,"learned, no cross-encoder",0.94,0.0710106382978723
+banking,"learned, no cross-encoder",0.945,0.0716931216931217
+banking,"learned, no cross-encoder",0.95,0.0725
+banking,"learned, no cross-encoder",0.955,0.0731675392670157
+banking,"learned, no cross-encoder",0.96,0.0740885416666666
+banking,"learned, no cross-encoder",0.965,0.0753886010362694
+banking,"learned, no cross-encoder",0.97,0.0769329896907216
+banking,"learned, no cross-encoder",0.975,0.0785897435897435
+banking,"learned, no cross-encoder",0.98,0.0803571428571428
+banking,"learned, no cross-encoder",0.985,0.0821065989847715
+banking,"learned, no cross-encoder",0.99,0.0832070707070707
+banking,"learned, no cross-encoder",0.995,0.0849246231155778
+banking,"learned, no cross-encoder",1.0,0.086625
+banking,learned verifier,0.005,0.025
+banking,learned verifier,0.01,0.025
+banking,learned verifier,0.015,0.0166666666666666
+banking,learned verifier,0.02,0.0125
+banking,learned verifier,0.025,0.01
+banking,learned verifier,0.03,0.0083333333333333
+banking,learned verifier,0.035,0.0071428571428571
+banking,learned verifier,0.04,0.00625
+banking,learned verifier,0.045,0.0055555555555555
+banking,learned verifier,0.05,0.005
+banking,learned verifier,0.055,0.0068181818181818
+banking,learned verifier,0.06,0.0083333333333333
+banking,learned verifier,0.065,0.0076923076923076
+banking,learned verifier,0.07,0.0071428571428571
+banking,learned verifier,0.075,0.0083333333333333
+banking,learned verifier,0.08,0.0078125
+banking,learned verifier,0.085,0.0073529411764705
+banking,learned verifier,0.09,0.0083333333333333
+banking,learned verifier,0.095,0.0092105263157894
+banking,learned verifier,0.1,0.00875
+banking,learned verifier,0.105,0.0083333333333333
+banking,learned verifier,0.11,0.0079545454545454
+banking,learned verifier,0.115,0.008695652173913
+banking,learned verifier,0.12,0.0083333333333333
+banking,learned verifier,0.125,0.008
+banking,learned verifier,0.13,0.0076923076923076
+banking,learned verifier,0.135,0.0074074074074074
+banking,learned verifier,0.14,0.0071428571428571
+banking,learned verifier,0.145,0.0077586206896551
+banking,learned verifier,0.15,0.0075
+banking,learned verifier,0.155,0.007258064516129
+banking,learned verifier,0.16,0.00703125
+banking,learned verifier,0.165,0.0083333333333333
+banking,learned verifier,0.17,0.0080882352941176
+banking,learned verifier,0.175,0.0078571428571428
+banking,learned verifier,0.18,0.0083333333333333
+banking,learned verifier,0.185,0.0081081081081081
+banking,learned verifier,0.19,0.0085526315789473
+banking,learned verifier,0.195,0.0089743589743589
+banking,learned verifier,0.2,0.00875
+banking,learned verifier,0.205,0.0085365853658536
+banking,learned verifier,0.21,0.0083333333333333
+banking,learned verifier,0.215,0.0081395348837209
+banking,learned verifier,0.22,0.0079545454545454
+banking,learned verifier,0.225,0.0083333333333333
+banking,learned verifier,0.23,0.0081521739130434
+banking,learned verifier,0.235,0.0079787234042553
+banking,learned verifier,0.24,0.0078125
+banking,learned verifier,0.245,0.0076530612244897
+banking,learned verifier,0.25,0.0075
+banking,learned verifier,0.255,0.0078431372549019
+banking,learned verifier,0.26,0.0081730769230769
+banking,learned verifier,0.265,0.0084905660377358
+banking,learned verifier,0.27,0.0083333333333333
+banking,learned verifier,0.275,0.009090909090909
+banking,learned verifier,0.28,0.0098214285714285
+banking,learned verifier,0.285,0.0096491228070175
+banking,learned verifier,0.29,0.0094827586206896
+banking,learned verifier,0.295,0.009322033898305
+banking,learned verifier,0.3,0.01
+banking,learned verifier,0.305,0.0102459016393442
+banking,learned verifier,0.31,0.0108870967741935
+banking,learned verifier,0.315,0.0107142857142857
+banking,learned verifier,0.32,0.010546875
+banking,learned verifier,0.325,0.0107692307692307
+banking,learned verifier,0.33,0.0109848484848484
+banking,learned verifier,0.335,0.0115671641791044
+banking,learned verifier,0.34,0.0121323529411764
+banking,learned verifier,0.345,0.0119565217391304
+banking,learned verifier,0.35,0.0128571428571428
+banking,learned verifier,0.355,0.0126760563380281
+banking,learned verifier,0.36,0.0128472222222222
+banking,learned verifier,0.365,0.0130136986301369
+banking,learned verifier,0.37,0.0131756756756756
+banking,learned verifier,0.375,0.0133333333333333
+banking,learned verifier,0.38,0.0138157894736842
+banking,learned verifier,0.385,0.0136363636363636
+banking,learned verifier,0.39,0.0141025641025641
+banking,learned verifier,0.395,0.0151898734177215
+banking,learned verifier,0.4,0.0153125
+banking,learned verifier,0.405,0.015432098765432
+banking,learned verifier,0.41,0.0155487804878048
+banking,learned verifier,0.415,0.0162650602409638
+banking,learned verifier,0.42,0.0169642857142857
+banking,learned verifier,0.425,0.0176470588235294
+banking,learned verifier,0.43,0.0180232558139534
+banking,learned verifier,0.435,0.0178160919540229
+banking,learned verifier,0.44,0.018465909090909
+banking,learned verifier,0.445,0.0199438202247191
+banking,learned verifier,0.45,0.0205555555555555
+banking,learned verifier,0.455,0.0203296703296703
+banking,learned verifier,0.46,0.0203804347826086
+banking,learned verifier,0.465,0.0206989247311827
+banking,learned verifier,0.47,0.0207446808510638
+banking,learned verifier,0.475,0.0213157894736842
+banking,learned verifier,0.48,0.0213541666666666
+banking,learned verifier,0.485,0.0213917525773195
+banking,learned verifier,0.49,0.0214285714285714
+banking,learned verifier,0.495,0.0214646464646464
+banking,learned verifier,0.5,0.0215
+banking,learned verifier,0.505,0.0215346534653465
+banking,learned verifier,0.51,0.0230392156862745
+banking,learned verifier,0.515,0.0228155339805825
+banking,learned verifier,0.52,0.0228365384615384
+banking,learned verifier,0.525,0.0233333333333333
+banking,learned verifier,0.53,0.0238207547169811
+banking,learned verifier,0.535,0.0240654205607476
+banking,learned verifier,0.54,0.024074074074074
+banking,learned verifier,0.545,0.0243119266055045
+banking,learned verifier,0.55,0.0245454545454545
+banking,learned verifier,0.555,0.0252252252252252
+banking,learned verifier,0.56,0.025
+banking,learned verifier,0.565,0.025221238938053
+banking,learned verifier,0.57,0.0258771929824561
+banking,learned verifier,0.575,0.0265217391304347
+banking,learned verifier,0.58,0.0267241379310344
+banking,learned verifier,0.585,0.0271367521367521
+banking,learned verifier,0.59,0.0273305084745762
+banking,learned verifier,0.595,0.0275210084033613
+banking,learned verifier,0.6,0.0277083333333333
+banking,learned verifier,0.605,0.027892561983471
+banking,learned verifier,0.61,0.0280737704918032
+banking,learned verifier,0.615,0.0284552845528455
+banking,learned verifier,0.62,0.0284274193548387
+banking,learned verifier,0.625,0.0286
+banking,learned verifier,0.63,0.0287698412698412
+banking,learned verifier,0.635,0.0293307086614173
+banking,learned verifier,0.64,0.0302734375
+banking,learned verifier,0.645,0.0304263565891472
+banking,learned verifier,0.65,0.030576923076923
+banking,learned verifier,0.655,0.0314885496183206
+banking,learned verifier,0.66,0.0316287878787878
+banking,learned verifier,0.665,0.0325187969924812
+banking,learned verifier,0.67,0.0326492537313432
+banking,learned verifier,0.675,0.0327777777777777
+banking,learned verifier,0.68,0.0330882352941176
+banking,learned verifier,0.685,0.0333941605839416
+banking,learned verifier,0.69,0.033695652173913
+banking,learned verifier,0.695,0.0347122302158273
+banking,learned verifier,0.7,0.035
+banking,learned verifier,0.705,0.0354609929078014
+banking,learned verifier,0.71,0.0359154929577464
+banking,learned verifier,0.715,0.036013986013986
+banking,learned verifier,0.72,0.0362847222222222
+banking,learned verifier,0.725,0.0368965517241379
+banking,learned verifier,0.73,0.0380136986301369
+banking,learned verifier,0.735,0.0382653061224489
+banking,learned verifier,0.74,0.0383445945945945
+banking,learned verifier,0.745,0.0384228187919463
+banking,learned verifier,0.75,0.0388333333333333
+banking,learned verifier,0.755,0.039569536423841
+banking,learned verifier,0.76,0.0401315789473684
+banking,learned verifier,0.765,0.0405228758169934
+banking,learned verifier,0.77,0.0422077922077922
+banking,learned verifier,0.775,0.0430645161290322
+banking,learned verifier,0.78,0.0432692307692307
+banking,learned verifier,0.785,0.0437898089171974
+banking,learned verifier,0.79,0.0441455696202531
+banking,learned verifier,0.795,0.0449685534591194
+banking,learned verifier,0.8,0.04546875
+banking,learned verifier,0.805,0.0461180124223602
+banking,learned verifier,0.81,0.0462962962962962
+banking,learned verifier,0.815,0.0463190184049079
+banking,learned verifier,0.82,0.0474085365853658
+banking,learned verifier,0.825,0.0481818181818181
+banking,learned verifier,0.83,0.048644578313253
+banking,learned verifier,0.835,0.0495508982035928
+banking,learned verifier,0.84,0.0498511904761904
+banking,learned verifier,0.845,0.0507396449704142
+banking,learned verifier,0.85,0.050735294117647
+banking,learned verifier,0.855,0.0517543859649122
+banking,learned verifier,0.86,0.0527616279069767
+banking,learned verifier,0.865,0.0544797687861271
+banking,learned verifier,0.87,0.0550287356321839
+banking,learned verifier,0.875,0.0557142857142857
+banking,learned verifier,0.88,0.057528409090909
+banking,learned verifier,0.885,0.0586158192090395
+banking,learned verifier,0.89,0.0592696629213483
+banking,learned verifier,0.895,0.0596368715083798
+banking,learned verifier,0.9,0.0605555555555555
+banking,learned verifier,0.905,0.0609116022099447
+banking,learned verifier,0.91,0.0625
+banking,learned verifier,0.915,0.0635245901639344
+banking,learned verifier,0.92,0.0645380434782608
+banking,learned verifier,0.925,0.0654054054054054
+banking,learned verifier,0.93,0.0672043010752688
+banking,learned verifier,0.935,0.0684491978609625
+banking,learned verifier,0.94,0.0694148936170212
+banking,learned verifier,0.945,0.0707671957671957
+banking,learned verifier,0.95,0.071578947368421
+banking,learned verifier,0.955,0.0723821989528795
+banking,learned verifier,0.96,0.073046875
+banking,learned verifier,0.965,0.0742227979274611
+banking,learned verifier,0.97,0.0751288659793814
+banking,learned verifier,0.975,0.0767948717948718
+banking,learned verifier,0.98,0.0784438775510204
+banking,learned verifier,0.985,0.0804568527918781
+banking,learned verifier,0.99,0.0828282828282828
+banking,learned verifier,0.995,0.0847989949748743
+banking,learned verifier,1.0,0.086625
+banking,similarity + guard,0.005,0.0
+banking,similarity + guard,0.01,0.0
+banking,similarity + guard,0.015,0.0
+banking,similarity + guard,0.02,0.0
+banking,similarity + guard,0.025,0.0
+banking,similarity + guard,0.03,0.0
+banking,similarity + guard,0.035,0.0035714285714285713
+banking,similarity + guard,0.04,0.00625
+banking,similarity + guard,0.045,0.005555555555555556
+banking,similarity + guard,0.05,0.0075
+banking,similarity + guard,0.055,0.00909090909090909
+banking,similarity + guard,0.06,0.0125
+banking,similarity + guard,0.065,0.011538461538461539
+banking,similarity + guard,0.07,0.010714285714285714
+banking,similarity + guard,0.075,0.01
+banking,similarity + guard,0.08,0.0125
+banking,similarity + guard,0.085,0.011764705882352941
+banking,similarity + guard,0.09,0.011111111111111112
+banking,similarity + guard,0.095,0.010526315789473684
+banking,similarity + guard,0.1,0.01
+banking,similarity + guard,0.105,0.009523809523809525
+banking,similarity + guard,0.11,0.00909090909090909
+banking,similarity + guard,0.115,0.010869565217391304
+banking,similarity + guard,0.12,0.011458333333333333
+banking,similarity + guard,0.125,0.011
+banking,similarity + guard,0.13,0.011538461538461539
+banking,similarity + guard,0.135,0.012962962962962963
+banking,similarity + guard,0.14,0.013392857142857142
+banking,similarity + guard,0.145,0.013793103448275862
+banking,similarity + guard,0.15,0.014166666666666666
+banking,similarity + guard,0.155,0.01532258064516129
+banking,similarity + guard,0.16,0.015625
+banking,similarity + guard,0.165,0.015151515151515152
+banking,similarity + guard,0.17,0.015441176470588236
+banking,similarity + guard,0.175,0.016428571428571428
+banking,similarity + guard,0.18,0.017361111111111112
+banking,similarity + guard,0.185,0.016891891891891893
+banking,similarity + guard,0.19,0.017105263157894738
+banking,similarity + guard,0.195,0.016666666666666666
+banking,similarity + guard,0.2,0.0175
+banking,similarity + guard,0.205,0.01951219512195122
+banking,similarity + guard,0.21,0.019642857142857142
+banking,similarity + guard,0.215,0.01918604651162791
+banking,similarity + guard,0.22,0.019318181818181818
+banking,similarity + guard,0.225,0.019444444444444445
+banking,similarity + guard,0.23,0.019021739130434784
+banking,similarity + guard,0.235,0.019148936170212766
+banking,similarity + guard,0.24,0.01875
+banking,similarity + guard,0.245,0.018877551020408164
+banking,similarity + guard,0.25,0.0185
+banking,similarity + guard,0.255,0.018137254901960786
+banking,similarity + guard,0.26,0.01875
+banking,similarity + guard,0.265,0.01839622641509434
+banking,similarity + guard,0.27,0.01898148148148148
+banking,similarity + guard,0.275,0.019545454545454546
+banking,similarity + guard,0.28,0.020089285714285716
+banking,similarity + guard,0.285,0.019736842105263157
+banking,similarity + guard,0.29,0.01939655172413793
+banking,similarity + guard,0.295,0.02076271186440678
+banking,similarity + guard,0.3,0.02125
+banking,similarity + guard,0.305,0.020901639344262295
+banking,similarity + guard,0.31,0.02056451612903226
+banking,similarity + guard,0.315,0.02023809523809524
+banking,similarity + guard,0.32,0.02109375
+banking,similarity + guard,0.325,0.021538461538461538
+banking,similarity + guard,0.33,0.02196969696969697
+banking,similarity + guard,0.335,0.022014925373134327
+banking,similarity + guard,0.34,0.021691176470588235
+banking,similarity + guard,0.345,0.021739130434782608
+banking,similarity + guard,0.35,0.02142857142857143
+banking,similarity + guard,0.355,0.02112676056338028
+banking,similarity + guard,0.36,0.021527777777777778
+banking,similarity + guard,0.365,0.022945205479452054
+banking,similarity + guard,0.37,0.022635135135135136
+banking,similarity + guard,0.375,0.02266666666666667
+banking,similarity + guard,0.38,0.02236842105263158
+banking,similarity + guard,0.385,0.022402597402597403
+banking,similarity + guard,0.39,0.022435897435897436
+banking,similarity + guard,0.395,0.02341772151898734
+banking,similarity + guard,0.4,0.023125
+banking,similarity + guard,0.405,0.022839506172839506
+banking,similarity + guard,0.41,0.022560975609756097
+banking,similarity + guard,0.415,0.022289156626506025
+banking,similarity + guard,0.42,0.022916666666666665
+banking,similarity + guard,0.425,0.023823529411764705
+banking,similarity + guard,0.43,0.024127906976744187
+banking,similarity + guard,0.435,0.02442528735632184
+banking,similarity + guard,0.44,0.02528409090909091
+banking,similarity + guard,0.445,0.026123595505617977
+banking,similarity + guard,0.45,0.02666666666666667
+banking,similarity + guard,0.455,0.026923076923076925
+banking,similarity + guard,0.46,0.02717391304347826
+banking,similarity + guard,0.465,0.02795698924731183
+banking,similarity + guard,0.47,0.02898936170212766
+banking,similarity + guard,0.475,0.029473684210526315
+banking,similarity + guard,0.48,0.029166666666666667
+banking,similarity + guard,0.485,0.029123711340206186
+banking,similarity + guard,0.49,0.02959183673469388
+banking,similarity + guard,0.495,0.03005050505050505
+banking,similarity + guard,0.5,0.03075
+banking,similarity + guard,0.505,0.030445544554455445
+banking,similarity + guard,0.51,0.031127450980392157
+banking,similarity + guard,0.515,0.031796116504854366
+banking,similarity + guard,0.52,0.031971153846153844
+banking,similarity + guard,0.525,0.03238095238095238
+banking,similarity + guard,0.53,0.03231132075471698
+banking,similarity + guard,0.535,0.03247663551401869
+banking,similarity + guard,0.54,0.03217592592592593
+banking,similarity + guard,0.545,0.03256880733944954
+banking,similarity + guard,0.55,0.03318181818181818
+banking,similarity + guard,0.555,0.03333333333333333
+banking,similarity + guard,0.56,0.034375
+banking,similarity + guard,0.565,0.035398230088495575
+banking,similarity + guard,0.57,0.03618421052631579
+banking,similarity + guard,0.575,0.03695652173913044
+banking,similarity + guard,0.58,0.03771551724137931
+banking,similarity + guard,0.585,0.037606837606837605
+banking,similarity + guard,0.59,0.038135593220338986
+banking,similarity + guard,0.595,0.03802521008403361
+banking,similarity + guard,0.6,0.03875
+banking,similarity + guard,0.605,0.039049586776859505
+banking,similarity + guard,0.61,0.03913934426229508
+banking,similarity + guard,0.615,0.03943089430894309
+banking,similarity + guard,0.62,0.040120967741935486
+banking,similarity + guard,0.625,0.041
+banking,similarity + guard,0.63,0.041666666666666664
+banking,similarity + guard,0.635,0.04212598425196851
+banking,similarity + guard,0.64,0.0423828125
+banking,similarity + guard,0.645,0.04224806201550388
+banking,similarity + guard,0.65,0.04269230769230769
+banking,similarity + guard,0.655,0.0433206106870229
+banking,similarity + guard,0.66,0.04412878787878788
+banking,similarity + guard,0.665,0.04548872180451128
+banking,similarity + guard,0.67,0.04626865671641791
+banking,similarity + guard,0.675,0.04722222222222222
+banking,similarity + guard,0.68,0.04797794117647059
+banking,similarity + guard,0.685,0.049635036496350364
+banking,similarity + guard,0.69,0.051086956521739134
+banking,similarity + guard,0.695,0.052338129496402874
+banking,similarity + guard,0.7,0.053392857142857145
+banking,similarity + guard,0.705,0.0549645390070922
+banking,similarity + guard,0.71,0.05528169014084507
+banking,similarity + guard,0.715,0.057342657342657345
+banking,similarity + guard,0.72,0.058506944444444445
+banking,similarity + guard,0.725,0.0596551724137931
+banking,similarity + guard,0.73,0.060445205479452056
+banking,similarity + guard,0.735,0.06190476190476191
+banking,similarity + guard,0.74,0.06283783783783783
+banking,similarity + guard,0.745,0.06359060402684563
+banking,similarity + guard,0.75,0.065
+banking,similarity + guard,0.755,0.06655629139072848
+banking,similarity + guard,0.76,0.06726973684210526
+banking,similarity + guard,0.765,0.06911764705882353
+banking,similarity + guard,0.77,0.07061688311688312
+banking,similarity + guard,0.775,0.07145161290322581
+banking,similarity + guard,0.78,0.0733974358974359
+banking,similarity + guard,0.785,0.07531847133757961
+banking,similarity + guard,0.79,0.07753164556962025
+clinc,similarity,0.005,0.0
+clinc,similarity,0.01,0.0
+clinc,similarity,0.015,0.0
+clinc,similarity,0.02,0.0
+clinc,similarity,0.025,0.005
+clinc,similarity,0.03,0.0041666666666666
+clinc,similarity,0.035,0.0035714285714285
+clinc,similarity,0.04,0.003125
+clinc,similarity,0.045,0.0027777777777777
+clinc,similarity,0.05,0.0025
+clinc,similarity,0.055,0.0022727272727272
+clinc,similarity,0.06,0.0020833333333333
+clinc,similarity,0.065,0.0019230769230769
+clinc,similarity,0.07,0.0017857142857142
+clinc,similarity,0.075,0.0016666666666666
+clinc,similarity,0.08,0.0015625
+clinc,similarity,0.085,0.0014705882352941
+clinc,similarity,0.09,0.0013888888888888
+clinc,similarity,0.095,0.0013157894736842
+clinc,similarity,0.1,0.0025
+clinc,similarity,0.105,0.0035714285714285
+clinc,similarity,0.11,0.0045454545454545
+clinc,similarity,0.115,0.0043478260869565
+clinc,similarity,0.12,0.0041666666666666
+clinc,similarity,0.125,0.004
+clinc,similarity,0.13,0.0038461538461538
+clinc,similarity,0.135,0.0037037037037037
+clinc,similarity,0.14,0.0035714285714285
+clinc,similarity,0.145,0.0034482758620689
+clinc,similarity,0.15,0.0041666666666666
+clinc,similarity,0.155,0.0048387096774193
+clinc,similarity,0.16,0.0046875
+clinc,similarity,0.165,0.0045454545454545
+clinc,similarity,0.17,0.0044117647058823
+clinc,similarity,0.175,0.0042857142857142
+clinc,similarity,0.18,0.0041666666666666
+clinc,similarity,0.185,0.004054054054054
+clinc,similarity,0.19,0.0039473684210526
+clinc,similarity,0.195,0.0038461538461538
+clinc,similarity,0.2,0.00375
+clinc,similarity,0.205,0.0036585365853658
+clinc,similarity,0.21,0.0035714285714285
+clinc,similarity,0.215,0.0040697674418604
+clinc,similarity,0.22,0.0039772727272727
+clinc,similarity,0.225,0.0038888888888888
+clinc,similarity,0.23,0.0043478260869565
+clinc,similarity,0.235,0.0047872340425531
+clinc,similarity,0.24,0.0046875
+clinc,similarity,0.245,0.0045918367346938
+clinc,similarity,0.25,0.0045
+clinc,similarity,0.255,0.0044117647058823
+clinc,similarity,0.26,0.0052884615384615
+clinc,similarity,0.265,0.005188679245283
+clinc,similarity,0.27,0.0050925925925925
+clinc,similarity,0.275,0.005
+clinc,similarity,0.28,0.0049107142857142
+clinc,similarity,0.285,0.0052631578947368
+clinc,similarity,0.29,0.0051724137931034
+clinc,similarity,0.295,0.0050847457627118
+clinc,similarity,0.3,0.0054166666666666
+clinc,similarity,0.305,0.0065573770491803
+clinc,similarity,0.31,0.007258064516129
+clinc,similarity,0.315,0.0075396825396825
+clinc,similarity,0.32,0.007421875
+clinc,similarity,0.325,0.0073076923076923
+clinc,similarity,0.33,0.0071969696969696
+clinc,similarity,0.335,0.0078358208955223
+clinc,similarity,0.34,0.0080882352941176
+clinc,similarity,0.345,0.0079710144927536
+clinc,similarity,0.35,0.0082142857142857
+clinc,similarity,0.355,0.0084507042253521
+clinc,similarity,0.36,0.0090277777777777
+clinc,similarity,0.365,0.008904109589041
+clinc,similarity,0.37,0.0091216216216216
+clinc,similarity,0.375,0.0093333333333333
+clinc,similarity,0.38,0.0098684210526315
+clinc,similarity,0.385,0.0107142857142857
+clinc,similarity,0.39,0.0108974358974358
+clinc,similarity,0.395,0.0120253164556962
+clinc,similarity,0.4,0.0121875
+clinc,similarity,0.405,0.0129629629629629
+clinc,similarity,0.41,0.0128048780487804
+clinc,similarity,0.415,0.0129518072289156
+clinc,similarity,0.42,0.0133928571428571
+clinc,similarity,0.425,0.0141176470588235
+clinc,similarity,0.43,0.0142441860465116
+clinc,similarity,0.435,0.014367816091954
+clinc,similarity,0.44,0.0150568181818181
+clinc,similarity,0.445,0.0160112359550561
+clinc,similarity,0.45,0.0161111111111111
+clinc,similarity,0.455,0.0164835164835164
+clinc,similarity,0.46,0.0163043478260869
+clinc,similarity,0.465,0.0166666666666666
+clinc,similarity,0.47,0.0167553191489361
+clinc,similarity,0.475,0.0168421052631578
+clinc,similarity,0.48,0.0171875
+clinc,similarity,0.485,0.0175257731958762
+clinc,similarity,0.49,0.0173469387755102
+clinc,similarity,0.495,0.0171717171717171
+clinc,similarity,0.5,0.017
+clinc,similarity,0.505,0.0173267326732673
+clinc,similarity,0.51,0.0176470588235294
+clinc,similarity,0.515,0.0179611650485436
+clinc,similarity,0.52,0.0177884615384615
+clinc,similarity,0.525,0.0185714285714285
+clinc,similarity,0.53,0.0188679245283018
+clinc,similarity,0.535,0.0193925233644859
+clinc,similarity,0.54,0.0201388888888888
+clinc,similarity,0.545,0.0206422018348623
+clinc,similarity,0.55,0.0211363636363636
+clinc,similarity,0.555,0.0218468468468468
+clinc,similarity,0.56,0.0229910714285714
+clinc,similarity,0.565,0.0230088495575221
+clinc,similarity,0.57,0.0234649122807017
+clinc,similarity,0.575,0.0239130434782608
+clinc,similarity,0.58,0.0245689655172413
+clinc,similarity,0.585,0.0254273504273504
+clinc,similarity,0.59,0.0260593220338983
+clinc,similarity,0.595,0.026890756302521
+clinc,similarity,0.6,0.0275
+clinc,similarity,0.605,0.027892561983471
+clinc,similarity,0.61,0.0280737704918032
+clinc,similarity,0.615,0.0288617886178861
+clinc,similarity,0.62,0.0298387096774193
+clinc,similarity,0.625,0.03
+clinc,similarity,0.63,0.0309523809523809
+clinc,similarity,0.635,0.0311023622047244
+clinc,similarity,0.64,0.03203125
+clinc,similarity,0.645,0.0321705426356589
+clinc,similarity,0.65,0.033076923076923
+clinc,similarity,0.655,0.0339694656488549
+clinc,similarity,0.66,0.0352272727272727
+clinc,similarity,0.665,0.0355263157894736
+clinc,similarity,0.67,0.0363805970149253
+clinc,similarity,0.675,0.0362962962962963
+clinc,similarity,0.68,0.0365808823529411
+clinc,similarity,0.685,0.0366788321167883
+clinc,similarity,0.69,0.0384057971014492
+clinc,similarity,0.695,0.0390287769784172
+clinc,similarity,0.7,0.0394642857142857
+clinc,similarity,0.705,0.0402482269503546
+clinc,similarity,0.71,0.0411971830985915
+clinc,similarity,0.715,0.0424825174825174
+clinc,similarity,0.72,0.04375
+clinc,similarity,0.725,0.0448275862068965
+clinc,similarity,0.73,0.0457191780821917
+clinc,similarity,0.735,0.046938775510204
+clinc,similarity,0.74,0.0486486486486486
+clinc,similarity,0.745,0.0493288590604026
+clinc,similarity,0.75,0.0498333333333333
+clinc,similarity,0.755,0.0504966887417218
+clinc,similarity,0.76,0.0511513157894736
+clinc,similarity,0.765,0.0521241830065359
+clinc,similarity,0.77,0.0525974025974025
+clinc,similarity,0.775,0.0537096774193548
+clinc,similarity,0.78,0.0548076923076923
+clinc,similarity,0.785,0.0562101910828025
+clinc,similarity,0.79,0.0572784810126582
+clinc,similarity,0.795,0.0581761006289308
+clinc,similarity,0.8,0.0596875
+clinc,similarity,0.805,0.0607142857142857
+clinc,similarity,0.81,0.062037037037037
+clinc,similarity,0.815,0.0633435582822085
+clinc,similarity,0.82,0.0653963414634146
+clinc,similarity,0.825,0.0669696969696969
+clinc,similarity,0.83,0.0677710843373494
+clinc,similarity,0.835,0.0693113772455089
+clinc,similarity,0.84,0.0703869047619047
+clinc,similarity,0.845,0.0717455621301775
+clinc,similarity,0.85,0.0730882352941176
+clinc,similarity,0.855,0.0741228070175438
+clinc,similarity,0.86,0.075
+clinc,similarity,0.865,0.076300578034682
+clinc,similarity,0.87,0.0778735632183908
+clinc,similarity,0.875,0.0794285714285714
+clinc,similarity,0.88,0.0811079545454545
+clinc,similarity,0.885,0.082909604519774
+clinc,similarity,0.89,0.0855337078651685
+clinc,similarity,0.895,0.0871508379888268
+clinc,similarity,0.9,0.0893055555555555
+clinc,similarity,0.905,0.0912983425414364
+clinc,similarity,0.91,0.0931318681318681
+clinc,similarity,0.915,0.0953551912568306
+clinc,similarity,0.92,0.0967391304347826
+clinc,similarity,0.925,0.0986486486486486
+clinc,similarity,0.93,0.0995967741935483
+clinc,similarity,0.935,0.1012032085561497
+clinc,similarity,0.94,0.1037234042553191
+clinc,similarity,0.945,0.1056878306878306
+clinc,similarity,0.95,0.1081578947368421
+clinc,similarity,0.955,0.1108638743455497
+clinc,similarity,0.96,0.11328125
+clinc,similarity,0.965,0.1161917098445595
+clinc,similarity,0.97,0.1182989690721649
+clinc,similarity,0.975,0.1216666666666666
+clinc,similarity,0.98,0.125
+clinc,similarity,0.985,0.1279187817258883
+clinc,similarity,0.99,0.1318181818181818
+clinc,similarity,0.995,0.135678391959799
+clinc,similarity,1.0,0.139
+clinc,cross-encoder,0.005,0.0
+clinc,cross-encoder,0.01,0.0
+clinc,cross-encoder,0.015,0.0
+clinc,cross-encoder,0.02,0.0
+clinc,cross-encoder,0.025,0.005
+clinc,cross-encoder,0.03,0.0041666666666666
+clinc,cross-encoder,0.035,0.0035714285714285
+clinc,cross-encoder,0.04,0.003125
+clinc,cross-encoder,0.045,0.0027777777777777
+clinc,cross-encoder,0.05,0.005
+clinc,cross-encoder,0.055,0.0045454545454545
+clinc,cross-encoder,0.06,0.0041666666666666
+clinc,cross-encoder,0.065,0.0038461538461538
+clinc,cross-encoder,0.07,0.0053571428571428
+clinc,cross-encoder,0.075,0.0083333333333333
+clinc,cross-encoder,0.08,0.009375
+clinc,cross-encoder,0.085,0.0117647058823529
+clinc,cross-encoder,0.09,0.0125
+clinc,cross-encoder,0.095,0.0118421052631578
+clinc,cross-encoder,0.1,0.01375
+clinc,cross-encoder,0.105,0.013095238095238
+clinc,cross-encoder,0.11,0.0125
+clinc,cross-encoder,0.115,0.0130434782608695
+clinc,cross-encoder,0.12,0.0125
+clinc,cross-encoder,0.125,0.014
+clinc,cross-encoder,0.13,0.0134615384615384
+clinc,cross-encoder,0.135,0.0138888888888888
+clinc,cross-encoder,0.14,0.0142857142857142
+clinc,cross-encoder,0.145,0.0137931034482758
+clinc,cross-encoder,0.15,0.0133333333333333
+clinc,cross-encoder,0.155,0.0137096774193548
+clinc,cross-encoder,0.16,0.01328125
+clinc,cross-encoder,0.165,0.0128787878787878
+clinc,cross-encoder,0.17,0.013235294117647
+clinc,cross-encoder,0.175,0.0135714285714285
+clinc,cross-encoder,0.18,0.0138888888888888
+clinc,cross-encoder,0.185,0.0148648648648648
+clinc,cross-encoder,0.19,0.0144736842105263
+clinc,cross-encoder,0.195,0.0147435897435897
+clinc,cross-encoder,0.2,0.016875
+clinc,cross-encoder,0.205,0.0170731707317073
+clinc,cross-encoder,0.21,0.0166666666666666
+clinc,cross-encoder,0.215,0.016860465116279
+clinc,cross-encoder,0.22,0.0193181818181818
+clinc,cross-encoder,0.225,0.0188888888888888
+clinc,cross-encoder,0.23,0.0190217391304347
+clinc,cross-encoder,0.235,0.0186170212765957
+clinc,cross-encoder,0.24,0.0197916666666666
+clinc,cross-encoder,0.245,0.0193877551020408
+clinc,cross-encoder,0.25,0.02
+clinc,cross-encoder,0.255,0.0200980392156862
+clinc,cross-encoder,0.26,0.0197115384615384
+clinc,cross-encoder,0.265,0.0198113207547169
+clinc,cross-encoder,0.27,0.0199074074074074
+clinc,cross-encoder,0.275,0.0204545454545454
+clinc,cross-encoder,0.28,0.0214285714285714
+clinc,cross-encoder,0.285,0.0210526315789473
+clinc,cross-encoder,0.29,0.0219827586206896
+clinc,cross-encoder,0.295,0.0228813559322033
+clinc,cross-encoder,0.3,0.02375
+clinc,cross-encoder,0.305,0.0241803278688524
+clinc,cross-encoder,0.31,0.0241935483870967
+clinc,cross-encoder,0.315,0.0242063492063492
+clinc,cross-encoder,0.32,0.023828125
+clinc,cross-encoder,0.325,0.0234615384615384
+clinc,cross-encoder,0.33,0.0231060606060606
+clinc,cross-encoder,0.335,0.0238805970149253
+clinc,cross-encoder,0.34,0.0242647058823529
+clinc,cross-encoder,0.345,0.0239130434782608
+clinc,cross-encoder,0.35,0.0239285714285714
+clinc,cross-encoder,0.355,0.0235915492957746
+clinc,cross-encoder,0.36,0.0236111111111111
+clinc,cross-encoder,0.365,0.0236301369863013
+clinc,cross-encoder,0.37,0.0246621621621621
+clinc,cross-encoder,0.375,0.0246666666666666
+clinc,cross-encoder,0.38,0.0243421052631578
+clinc,cross-encoder,0.385,0.0243506493506493
+clinc,cross-encoder,0.39,0.0240384615384615
+clinc,cross-encoder,0.395,0.0237341772151898
+clinc,cross-encoder,0.4,0.0240625
+clinc,cross-encoder,0.405,0.024074074074074
+clinc,cross-encoder,0.41,0.0240853658536585
+clinc,cross-encoder,0.415,0.0243975903614457
+clinc,cross-encoder,0.42,0.025
+clinc,cross-encoder,0.425,0.0252941176470588
+clinc,cross-encoder,0.43,0.0261627906976744
+clinc,cross-encoder,0.435,0.0261494252873563
+clinc,cross-encoder,0.44,0.0261363636363636
+clinc,cross-encoder,0.445,0.0266853932584269
+clinc,cross-encoder,0.45,0.0266666666666666
+clinc,cross-encoder,0.455,0.0269230769230769
+clinc,cross-encoder,0.46,0.0269021739130434
+clinc,cross-encoder,0.465,0.0276881720430107
+clinc,cross-encoder,0.47,0.0287234042553191
+clinc,cross-encoder,0.475,0.0292105263157894
+clinc,cross-encoder,0.48,0.0296875
+clinc,cross-encoder,0.485,0.0296391752577319
+clinc,cross-encoder,0.49,0.0298469387755102
+clinc,cross-encoder,0.495,0.030050505050505
+clinc,cross-encoder,0.5,0.0305
+clinc,cross-encoder,0.505,0.0306930693069306
+clinc,cross-encoder,0.51,0.0311274509803921
+clinc,cross-encoder,0.515,0.0308252427184466
+clinc,cross-encoder,0.52,0.0310096153846153
+clinc,cross-encoder,0.525,0.0314285714285714
+clinc,cross-encoder,0.53,0.0313679245283018
+clinc,cross-encoder,0.535,0.0315420560747663
+clinc,cross-encoder,0.54,0.0324074074074074
+clinc,cross-encoder,0.545,0.0325688073394495
+clinc,cross-encoder,0.55,0.0329545454545454
+clinc,cross-encoder,0.555,0.0331081081081081
+clinc,cross-encoder,0.56,0.0332589285714285
+clinc,cross-encoder,0.565,0.0334070796460177
+clinc,cross-encoder,0.57,0.0333333333333333
+clinc,cross-encoder,0.575,0.0339130434782608
+clinc,cross-encoder,0.58,0.034051724137931
+clinc,cross-encoder,0.585,0.0339743589743589
+clinc,cross-encoder,0.59,0.0345338983050847
+clinc,cross-encoder,0.595,0.0350840336134453
+clinc,cross-encoder,0.6,0.0358333333333333
+clinc,cross-encoder,0.605,0.0361570247933884
+clinc,cross-encoder,0.61,0.0360655737704918
+clinc,cross-encoder,0.615,0.0361788617886178
+clinc,cross-encoder,0.62,0.0370967741935483
+clinc,cross-encoder,0.625,0.037
+clinc,cross-encoder,0.63,0.0375
+clinc,cross-encoder,0.635,0.0377952755905511
+clinc,cross-encoder,0.64,0.03828125
+clinc,cross-encoder,0.645,0.0387596899224806
+clinc,cross-encoder,0.65,0.0394230769230769
+clinc,cross-encoder,0.655,0.0400763358778625
+clinc,cross-encoder,0.66,0.0401515151515151
+clinc,cross-encoder,0.665,0.0407894736842105
+clinc,cross-encoder,0.67,0.041231343283582
+clinc,cross-encoder,0.675,0.0422222222222222
+clinc,cross-encoder,0.68,0.0422794117647058
+clinc,cross-encoder,0.685,0.0437956204379562
+clinc,cross-encoder,0.69,0.0445652173913043
+clinc,cross-encoder,0.695,0.0442446043165467
+clinc,cross-encoder,0.7,0.045
+clinc,cross-encoder,0.705,0.0453900709219858
+clinc,cross-encoder,0.71,0.0463028169014084
+clinc,cross-encoder,0.715,0.0468531468531468
+clinc,cross-encoder,0.72,0.0473958333333333
+clinc,cross-encoder,0.725,0.0484482758620689
+clinc,cross-encoder,0.73,0.048972602739726
+clinc,cross-encoder,0.735,0.0494897959183673
+clinc,cross-encoder,0.74,0.0508445945945945
+clinc,cross-encoder,0.745,0.0515100671140939
+clinc,cross-encoder,0.75,0.0526666666666666
+clinc,cross-encoder,0.755,0.0536423841059602
+clinc,cross-encoder,0.76,0.0542763157894736
+clinc,cross-encoder,0.765,0.0550653594771241
+clinc,cross-encoder,0.77,0.0553571428571428
+clinc,cross-encoder,0.775,0.0561290322580645
+clinc,cross-encoder,0.78,0.0575320512820512
+clinc,cross-encoder,0.785,0.0585987261146496
+clinc,cross-encoder,0.79,0.060126582278481
+clinc,cross-encoder,0.795,0.0610062893081761
+clinc,cross-encoder,0.8,0.0615625
+clinc,cross-encoder,0.805,0.0627329192546583
+clinc,cross-encoder,0.81,0.0638888888888888
+clinc,cross-encoder,0.815,0.0648773006134969
+clinc,cross-encoder,0.82,0.0661585365853658
+clinc,cross-encoder,0.825,0.0675757575757575
+clinc,cross-encoder,0.83,0.0680722891566265
+clinc,cross-encoder,0.835,0.0693113772455089
+clinc,cross-encoder,0.84,0.0712797619047619
+clinc,cross-encoder,0.845,0.0727810650887574
+clinc,cross-encoder,0.85,0.0747058823529411
+clinc,cross-encoder,0.855,0.0757309941520467
+clinc,cross-encoder,0.86,0.0770348837209302
+clinc,cross-encoder,0.865,0.0790462427745664
+clinc,cross-encoder,0.87,0.0804597701149425
+clinc,cross-encoder,0.875,0.082
+clinc,cross-encoder,0.88,0.0835227272727272
+clinc,cross-encoder,0.885,0.0850282485875706
+clinc,cross-encoder,0.89,0.086376404494382
+clinc,cross-encoder,0.895,0.0875698324022346
+clinc,cross-encoder,0.9,0.0894444444444444
+clinc,cross-encoder,0.905,0.0907458563535911
+clinc,cross-encoder,0.91,0.092032967032967
+clinc,cross-encoder,0.915,0.0933060109289617
+clinc,cross-encoder,0.92,0.0959239130434782
+clinc,cross-encoder,0.925,0.0979729729729729
+clinc,cross-encoder,0.93,0.1
+clinc,cross-encoder,0.935,0.1018716577540106
+clinc,cross-encoder,0.94,0.1037234042553191
+clinc,cross-encoder,0.945,0.1059523809523809
+clinc,cross-encoder,0.95,0.1086842105263157
+clinc,cross-encoder,0.955,0.1109947643979057
+clinc,cross-encoder,0.96,0.1138020833333333
+clinc,cross-encoder,0.965,0.1170984455958549
+clinc,cross-encoder,0.97,0.1198453608247422
+clinc,cross-encoder,0.975,0.1223076923076923
+clinc,cross-encoder,0.98,0.1252551020408163
+clinc,cross-encoder,0.985,0.1281725888324873
+clinc,cross-encoder,0.99,0.1308080808080808
+clinc,cross-encoder,0.995,0.1350502512562814
+clinc,cross-encoder,1.0,0.139
+clinc,"learned, no cross-encoder",0.005,0.0
+clinc,"learned, no cross-encoder",0.01,0.0
+clinc,"learned, no cross-encoder",0.015,0.0083333333333333
+clinc,"learned, no cross-encoder",0.02,0.00625
+clinc,"learned, no cross-encoder",0.025,0.01
+clinc,"learned, no cross-encoder",0.03,0.0083333333333333
+clinc,"learned, no cross-encoder",0.035,0.0071428571428571
+clinc,"learned, no cross-encoder",0.04,0.00625
+clinc,"learned, no cross-encoder",0.045,0.0055555555555555
+clinc,"learned, no cross-encoder",0.05,0.0075
+clinc,"learned, no cross-encoder",0.055,0.0068181818181818
+clinc,"learned, no cross-encoder",0.06,0.0083333333333333
+clinc,"learned, no cross-encoder",0.065,0.0076923076923076
+clinc,"learned, no cross-encoder",0.07,0.0071428571428571
+clinc,"learned, no cross-encoder",0.075,0.0066666666666666
+clinc,"learned, no cross-encoder",0.08,0.00625
+clinc,"learned, no cross-encoder",0.085,0.0058823529411764
+clinc,"learned, no cross-encoder",0.09,0.0055555555555555
+clinc,"learned, no cross-encoder",0.095,0.0052631578947368
+clinc,"learned, no cross-encoder",0.1,0.005
+clinc,"learned, no cross-encoder",0.105,0.0071428571428571
+clinc,"learned, no cross-encoder",0.11,0.0068181818181818
+clinc,"learned, no cross-encoder",0.115,0.0065217391304347
+clinc,"learned, no cross-encoder",0.12,0.00625
+clinc,"learned, no cross-encoder",0.125,0.006
+clinc,"learned, no cross-encoder",0.13,0.0057692307692307
+clinc,"learned, no cross-encoder",0.135,0.0055555555555555
+clinc,"learned, no cross-encoder",0.14,0.0071428571428571
+clinc,"learned, no cross-encoder",0.145,0.0068965517241379
+clinc,"learned, no cross-encoder",0.15,0.0083333333333333
+clinc,"learned, no cross-encoder",0.155,0.0088709677419354
+clinc,"learned, no cross-encoder",0.16,0.009375
+clinc,"learned, no cross-encoder",0.165,0.009090909090909
+clinc,"learned, no cross-encoder",0.17,0.0095588235294117
+clinc,"learned, no cross-encoder",0.175,0.0092857142857142
+clinc,"learned, no cross-encoder",0.18,0.0090277777777777
+clinc,"learned, no cross-encoder",0.185,0.0094594594594594
+clinc,"learned, no cross-encoder",0.19,0.0092105263157894
+clinc,"learned, no cross-encoder",0.195,0.0096153846153846
+clinc,"learned, no cross-encoder",0.2,0.009375
+clinc,"learned, no cross-encoder",0.205,0.0097560975609756
+clinc,"learned, no cross-encoder",0.21,0.0101190476190476
+clinc,"learned, no cross-encoder",0.215,0.0098837209302325
+clinc,"learned, no cross-encoder",0.22,0.0096590909090909
+clinc,"learned, no cross-encoder",0.225,0.0094444444444444
+clinc,"learned, no cross-encoder",0.23,0.0092391304347826
+clinc,"learned, no cross-encoder",0.235,0.0090425531914893
+clinc,"learned, no cross-encoder",0.24,0.0088541666666666
+clinc,"learned, no cross-encoder",0.245,0.0086734693877551
+clinc,"learned, no cross-encoder",0.25,0.0095
+clinc,"learned, no cross-encoder",0.255,0.0098039215686274
+clinc,"learned, no cross-encoder",0.26,0.010576923076923
+clinc,"learned, no cross-encoder",0.265,0.0108490566037735
+clinc,"learned, no cross-encoder",0.27,0.012037037037037
+clinc,"learned, no cross-encoder",0.275,0.0118181818181818
+clinc,"learned, no cross-encoder",0.28,0.0116071428571428
+clinc,"learned, no cross-encoder",0.285,0.0118421052631578
+clinc,"learned, no cross-encoder",0.29,0.0116379310344827
+clinc,"learned, no cross-encoder",0.295,0.011864406779661
+clinc,"learned, no cross-encoder",0.3,0.0129166666666666
+clinc,"learned, no cross-encoder",0.305,0.0131147540983606
+clinc,"learned, no cross-encoder",0.31,0.0133064516129032
+clinc,"learned, no cross-encoder",0.315,0.013095238095238
+clinc,"learned, no cross-encoder",0.32,0.013671875
+clinc,"learned, no cross-encoder",0.325,0.0142307692307692
+clinc,"learned, no cross-encoder",0.33,0.0140151515151515
+clinc,"learned, no cross-encoder",0.335,0.0145522388059701
+clinc,"learned, no cross-encoder",0.34,0.0150735294117647
+clinc,"learned, no cross-encoder",0.345,0.0152173913043478
+clinc,"learned, no cross-encoder",0.35,0.0160714285714285
+clinc,"learned, no cross-encoder",0.355,0.0161971830985915
+clinc,"learned, no cross-encoder",0.36,0.0163194444444444
+clinc,"learned, no cross-encoder",0.365,0.0160958904109589
+clinc,"learned, no cross-encoder",0.37,0.0162162162162162
+clinc,"learned, no cross-encoder",0.375,0.016
+clinc,"learned, no cross-encoder",0.38,0.0161184210526315
+clinc,"learned, no cross-encoder",0.385,0.0159090909090909
+clinc,"learned, no cross-encoder",0.39,0.016025641025641
+clinc,"learned, no cross-encoder",0.395,0.0158227848101265
+clinc,"learned, no cross-encoder",0.4,0.015625
+clinc,"learned, no cross-encoder",0.405,0.015432098765432
+clinc,"learned, no cross-encoder",0.41,0.0158536585365853
+clinc,"learned, no cross-encoder",0.415,0.0162650602409638
+clinc,"learned, no cross-encoder",0.42,0.0160714285714285
+clinc,"learned, no cross-encoder",0.425,0.0167647058823529
+clinc,"learned, no cross-encoder",0.43,0.0171511627906976
+clinc,"learned, no cross-encoder",0.435,0.018103448275862
+clinc,"learned, no cross-encoder",0.44,0.0181818181818181
+clinc,"learned, no cross-encoder",0.445,0.0179775280898876
+clinc,"learned, no cross-encoder",0.45,0.0177777777777777
+clinc,"learned, no cross-encoder",0.455,0.0175824175824175
+clinc,"learned, no cross-encoder",0.46,0.017391304347826
+clinc,"learned, no cross-encoder",0.465,0.0177419354838709
+clinc,"learned, no cross-encoder",0.47,0.0175531914893617
+clinc,"learned, no cross-encoder",0.475,0.0184210526315789
+clinc,"learned, no cross-encoder",0.48,0.01875
+clinc,"learned, no cross-encoder",0.485,0.0185567010309278
+clinc,"learned, no cross-encoder",0.49,0.0186224489795918
+clinc,"learned, no cross-encoder",0.495,0.0194444444444444
+clinc,"learned, no cross-encoder",0.5,0.0195
+clinc,"learned, no cross-encoder",0.505,0.0193069306930693
+clinc,"learned, no cross-encoder",0.51,0.0200980392156862
+clinc,"learned, no cross-encoder",0.515,0.0203883495145631
+clinc,"learned, no cross-encoder",0.52,0.0206730769230769
+clinc,"learned, no cross-encoder",0.525,0.0207142857142857
+clinc,"learned, no cross-encoder",0.53,0.020754716981132
+clinc,"learned, no cross-encoder",0.535,0.0207943925233644
+clinc,"learned, no cross-encoder",0.54,0.0208333333333333
+clinc,"learned, no cross-encoder",0.545,0.0211009174311926
+clinc,"learned, no cross-encoder",0.55,0.0213636363636363
+clinc,"learned, no cross-encoder",0.555,0.0218468468468468
+clinc,"learned, no cross-encoder",0.56,0.0220982142857142
+clinc,"learned, no cross-encoder",0.565,0.0223451327433628
+clinc,"learned, no cross-encoder",0.57,0.0225877192982456
+clinc,"learned, no cross-encoder",0.575,0.022391304347826
+clinc,"learned, no cross-encoder",0.58,0.0224137931034482
+clinc,"learned, no cross-encoder",0.585,0.0226495726495726
+clinc,"learned, no cross-encoder",0.59,0.0226694915254237
+clinc,"learned, no cross-encoder",0.595,0.0228991596638655
+clinc,"learned, no cross-encoder",0.6,0.0241666666666666
+clinc,"learned, no cross-encoder",0.605,0.0245867768595041
+clinc,"learned, no cross-encoder",0.61,0.0245901639344262
+clinc,"learned, no cross-encoder",0.615,0.025
+clinc,"learned, no cross-encoder",0.62,0.0258064516129032
+clinc,"learned, no cross-encoder",0.625,0.0264
+clinc,"learned, no cross-encoder",0.63,0.0267857142857142
+clinc,"learned, no cross-encoder",0.635,0.027755905511811
+clinc,"learned, no cross-encoder",0.64,0.0287109375
+clinc,"learned, no cross-encoder",0.645,0.0290697674418604
+clinc,"learned, no cross-encoder",0.65,0.0301923076923076
+clinc,"learned, no cross-encoder",0.655,0.0303435114503816
+clinc,"learned, no cross-encoder",0.66,0.0308712121212121
+clinc,"learned, no cross-encoder",0.665,0.0306390977443609
+clinc,"learned, no cross-encoder",0.67,0.0319029850746268
+clinc,"learned, no cross-encoder",0.675,0.0325925925925925
+clinc,"learned, no cross-encoder",0.68,0.0329044117647058
+clinc,"learned, no cross-encoder",0.685,0.0328467153284671
+clinc,"learned, no cross-encoder",0.69,0.033695652173913
+clinc,"learned, no cross-encoder",0.695,0.0343525179856115
+clinc,"learned, no cross-encoder",0.7,0.0353571428571428
+clinc,"learned, no cross-encoder",0.705,0.0359929078014184
+clinc,"learned, no cross-encoder",0.71,0.0369718309859154
+clinc,"learned, no cross-encoder",0.715,0.0375874125874125
+clinc,"learned, no cross-encoder",0.72,0.0380208333333333
+clinc,"learned, no cross-encoder",0.725,0.0384482758620689
+clinc,"learned, no cross-encoder",0.73,0.0388698630136986
+clinc,"learned, no cross-encoder",0.735,0.0394557823129251
+clinc,"learned, no cross-encoder",0.74,0.0396959459459459
+clinc,"learned, no cross-encoder",0.745,0.0406040268456375
+clinc,"learned, no cross-encoder",0.75,0.0413333333333333
+clinc,"learned, no cross-encoder",0.755,0.0420529801324503
+clinc,"learned, no cross-encoder",0.76,0.0435855263157894
+clinc,"learned, no cross-encoder",0.765,0.0444444444444444
+clinc,"learned, no cross-encoder",0.77,0.0451298701298701
+clinc,"learned, no cross-encoder",0.775,0.0461290322580645
+clinc,"learned, no cross-encoder",0.78,0.0471153846153846
+clinc,"learned, no cross-encoder",0.785,0.0477707006369426
+clinc,"learned, no cross-encoder",0.79,0.0490506329113924
+clinc,"learned, no cross-encoder",0.795,0.0507861635220125
+clinc,"learned, no cross-encoder",0.8,0.05171875
+clinc,"learned, no cross-encoder",0.805,0.0527950310559006
+clinc,"learned, no cross-encoder",0.81,0.0535493827160493
+clinc,"learned, no cross-encoder",0.815,0.0550613496932515
+clinc,"learned, no cross-encoder",0.82,0.0567073170731707
+clinc,"learned, no cross-encoder",0.825,0.0577272727272727
+clinc,"learned, no cross-encoder",0.83,0.0590361445783132
+clinc,"learned, no cross-encoder",0.835,0.0600299401197604
+clinc,"learned, no cross-encoder",0.84,0.0617559523809523
+clinc,"learned, no cross-encoder",0.845,0.0637573964497041
+clinc,"learned, no cross-encoder",0.85,0.0660294117647058
+clinc,"learned, no cross-encoder",0.855,0.0673976608187134
+clinc,"learned, no cross-encoder",0.86,0.0690406976744186
+clinc,"learned, no cross-encoder",0.865,0.070664739884393
+clinc,"learned, no cross-encoder",0.87,0.0722701149425287
+clinc,"learned, no cross-encoder",0.875,0.0741428571428571
+clinc,"learned, no cross-encoder",0.88,0.0754261363636363
+clinc,"learned, no cross-encoder",0.885,0.0778248587570621
+clinc,"learned, no cross-encoder",0.89,0.0800561797752809
+clinc,"learned, no cross-encoder",0.895,0.0821229050279329
+clinc,"learned, no cross-encoder",0.9,0.0843055555555555
+clinc,"learned, no cross-encoder",0.905,0.0861878453038674
+clinc,"learned, no cross-encoder",0.91,0.0876373626373626
+clinc,"learned, no cross-encoder",0.915,0.0904371584699453
+clinc,"learned, no cross-encoder",0.92,0.0927989130434782
+clinc,"learned, no cross-encoder",0.925,0.0943243243243243
+clinc,"learned, no cross-encoder",0.93,0.0966397849462365
+clinc,"learned, no cross-encoder",0.935,0.0987967914438502
+clinc,"learned, no cross-encoder",0.94,0.101063829787234
+clinc,"learned, no cross-encoder",0.945,0.1035714285714285
+clinc,"learned, no cross-encoder",0.95,0.1052631578947368
+clinc,"learned, no cross-encoder",0.955,0.1077225130890052
+clinc,"learned, no cross-encoder",0.96,0.1106770833333333
+clinc,"learned, no cross-encoder",0.965,0.11360103626943
+clinc,"learned, no cross-encoder",0.97,0.1167525773195876
+clinc,"learned, no cross-encoder",0.975,0.1202564102564102
+clinc,"learned, no cross-encoder",0.98,0.1239795918367347
+clinc,"learned, no cross-encoder",0.985,0.1274111675126903
+clinc,"learned, no cross-encoder",0.99,0.1314393939393939
+clinc,"learned, no cross-encoder",0.995,0.1353015075376884
+clinc,"learned, no cross-encoder",1.0,0.139
+clinc,learned verifier,0.005,0.0
+clinc,learned verifier,0.01,0.0
+clinc,learned verifier,0.015,0.0083333333333333
+clinc,learned verifier,0.02,0.00625
+clinc,learned verifier,0.025,0.01
+clinc,learned verifier,0.03,0.0083333333333333
+clinc,learned verifier,0.035,0.0071428571428571
+clinc,learned verifier,0.04,0.00625
+clinc,learned verifier,0.045,0.0055555555555555
+clinc,learned verifier,0.05,0.005
+clinc,learned verifier,0.055,0.0045454545454545
+clinc,learned verifier,0.06,0.0041666666666666
+clinc,learned verifier,0.065,0.0038461538461538
+clinc,learned verifier,0.07,0.0053571428571428
+clinc,learned verifier,0.075,0.0066666666666666
+clinc,learned verifier,0.08,0.00625
+clinc,learned verifier,0.085,0.0058823529411764
+clinc,learned verifier,0.09,0.0055555555555555
+clinc,learned verifier,0.095,0.0052631578947368
+clinc,learned verifier,0.1,0.005
+clinc,learned verifier,0.105,0.0047619047619047
+clinc,learned verifier,0.11,0.0045454545454545
+clinc,learned verifier,0.115,0.0054347826086956
+clinc,learned verifier,0.12,0.0052083333333333
+clinc,learned verifier,0.125,0.005
+clinc,learned verifier,0.13,0.0057692307692307
+clinc,learned verifier,0.135,0.0055555555555555
+clinc,learned verifier,0.14,0.00625
+clinc,learned verifier,0.145,0.0068965517241379
+clinc,learned verifier,0.15,0.0066666666666666
+clinc,learned verifier,0.155,0.0064516129032258
+clinc,learned verifier,0.16,0.00703125
+clinc,learned verifier,0.165,0.0068181818181818
+clinc,learned verifier,0.17,0.0066176470588235
+clinc,learned verifier,0.175,0.0064285714285714
+clinc,learned verifier,0.18,0.0083333333333333
+clinc,learned verifier,0.185,0.0081081081081081
+clinc,learned verifier,0.19,0.0085526315789473
+clinc,learned verifier,0.195,0.0083333333333333
+clinc,learned verifier,0.2,0.008125
+clinc,learned verifier,0.205,0.0085365853658536
+clinc,learned verifier,0.21,0.0089285714285714
+clinc,learned verifier,0.215,0.0087209302325581
+clinc,learned verifier,0.22,0.0085227272727272
+clinc,learned verifier,0.225,0.0083333333333333
+clinc,learned verifier,0.23,0.0081521739130434
+clinc,learned verifier,0.235,0.0095744680851063
+clinc,learned verifier,0.24,0.0098958333333333
+clinc,learned verifier,0.245,0.010204081632653
+clinc,learned verifier,0.25,0.011
+clinc,learned verifier,0.255,0.0107843137254901
+clinc,learned verifier,0.26,0.010576923076923
+clinc,learned verifier,0.265,0.0108490566037735
+clinc,learned verifier,0.27,0.0111111111111111
+clinc,learned verifier,0.275,0.0109090909090909
+clinc,learned verifier,0.28,0.0107142857142857
+clinc,learned verifier,0.285,0.0122807017543859
+clinc,learned verifier,0.29,0.0120689655172413
+clinc,learned verifier,0.295,0.0122881355932203
+clinc,learned verifier,0.3,0.0125
+clinc,learned verifier,0.305,0.0131147540983606
+clinc,learned verifier,0.31,0.0141129032258064
+clinc,learned verifier,0.315,0.0146825396825396
+clinc,learned verifier,0.32,0.01484375
+clinc,learned verifier,0.325,0.015
+clinc,learned verifier,0.33,0.0147727272727272
+clinc,learned verifier,0.335,0.0149253731343283
+clinc,learned verifier,0.34,0.0150735294117647
+clinc,learned verifier,0.345,0.0148550724637681
+clinc,learned verifier,0.35,0.0146428571428571
+clinc,learned verifier,0.355,0.0147887323943661
+clinc,learned verifier,0.36,0.0149305555555555
+clinc,learned verifier,0.365,0.0154109589041095
+clinc,learned verifier,0.37,0.0155405405405405
+clinc,learned verifier,0.375,0.0156666666666666
+clinc,learned verifier,0.38,0.0161184210526315
+clinc,learned verifier,0.385,0.0162337662337662
+clinc,learned verifier,0.39,0.0163461538461538
+clinc,learned verifier,0.395,0.0164556962025316
+clinc,learned verifier,0.4,0.01625
+clinc,learned verifier,0.405,0.0160493827160493
+clinc,learned verifier,0.41,0.0158536585365853
+clinc,learned verifier,0.415,0.0156626506024096
+clinc,learned verifier,0.42,0.0160714285714285
+clinc,learned verifier,0.425,0.0161764705882352
+clinc,learned verifier,0.43,0.0162790697674418
+clinc,learned verifier,0.435,0.0163793103448275
+clinc,learned verifier,0.44,0.0170454545454545
+clinc,learned verifier,0.445,0.0174157303370786
+clinc,learned verifier,0.45,0.0175
+clinc,learned verifier,0.455,0.0175824175824175
+clinc,learned verifier,0.46,0.017391304347826
+clinc,learned verifier,0.465,0.018010752688172
+clinc,learned verifier,0.47,0.0178191489361702
+clinc,learned verifier,0.475,0.0184210526315789
+clinc,learned verifier,0.48,0.0184895833333333
+clinc,learned verifier,0.485,0.0185567010309278
+clinc,learned verifier,0.49,0.0188775510204081
+clinc,learned verifier,0.495,0.0196969696969696
+clinc,learned verifier,0.5,0.0195
+clinc,learned verifier,0.505,0.0195544554455445
+clinc,learned verifier,0.51,0.0200980392156862
+clinc,learned verifier,0.515,0.0203883495145631
+clinc,learned verifier,0.52,0.0206730769230769
+clinc,learned verifier,0.525,0.0207142857142857
+clinc,learned verifier,0.53,0.0205188679245283
+clinc,learned verifier,0.535,0.0205607476635514
+clinc,learned verifier,0.54,0.0206018518518518
+clinc,learned verifier,0.545,0.0208715596330275
+clinc,learned verifier,0.55,0.0211363636363636
+clinc,learned verifier,0.555,0.0213963963963963
+clinc,learned verifier,0.56,0.021875
+clinc,learned verifier,0.565,0.0219026548672566
+clinc,learned verifier,0.57,0.0225877192982456
+clinc,learned verifier,0.575,0.0228260869565217
+clinc,learned verifier,0.58,0.0232758620689655
+clinc,learned verifier,0.585,0.0237179487179487
+clinc,learned verifier,0.59,0.0235169491525423
+clinc,learned verifier,0.595,0.0239495798319327
+clinc,learned verifier,0.6,0.024375
+clinc,learned verifier,0.605,0.025
+clinc,learned verifier,0.61,0.025
+clinc,learned verifier,0.615,0.0256097560975609
+clinc,learned verifier,0.62,0.0262096774193548
+clinc,learned verifier,0.625,0.0266
+clinc,learned verifier,0.63,0.0267857142857142
+clinc,learned verifier,0.635,0.0271653543307086
+clinc,learned verifier,0.64,0.0275390625
+clinc,learned verifier,0.645,0.0284883720930232
+clinc,learned verifier,0.65,0.0294230769230769
+clinc,learned verifier,0.655,0.0299618320610687
+clinc,learned verifier,0.66,0.0301136363636363
+clinc,learned verifier,0.665,0.0310150375939849
+clinc,learned verifier,0.67,0.0319029850746268
+clinc,learned verifier,0.675,0.0324074074074074
+clinc,learned verifier,0.68,0.0330882352941176
+clinc,learned verifier,0.685,0.033941605839416
+clinc,learned verifier,0.69,0.034963768115942
+clinc,learned verifier,0.695,0.0350719424460431
+clinc,learned verifier,0.7,0.0355357142857142
+clinc,learned verifier,0.705,0.0359929078014184
+clinc,learned verifier,0.71,0.0359154929577464
+clinc,learned verifier,0.715,0.037062937062937
+clinc,learned verifier,0.72,0.0378472222222222
+clinc,learned verifier,0.725,0.0384482758620689
+clinc,learned verifier,0.73,0.0390410958904109
+clinc,learned verifier,0.735,0.039625850340136
+clinc,learned verifier,0.74,0.0400337837837837
+clinc,learned verifier,0.745,0.0402684563758389
+clinc,learned verifier,0.75,0.041
+clinc,learned verifier,0.755,0.041887417218543
+clinc,learned verifier,0.76,0.0422697368421052
+clinc,learned verifier,0.765,0.0436274509803921
+clinc,learned verifier,0.77,0.0456168831168831
+clinc,learned verifier,0.775,0.0469354838709677
+clinc,learned verifier,0.78,0.0479166666666666
+clinc,learned verifier,0.785,0.0488853503184713
+clinc,learned verifier,0.79,0.0501582278481012
+clinc,learned verifier,0.795,0.0512578616352201
+clinc,learned verifier,0.8,0.05171875
+clinc,learned verifier,0.805,0.0532608695652173
+clinc,learned verifier,0.81,0.0544753086419753
+clinc,learned verifier,0.815,0.0550613496932515
+clinc,learned verifier,0.82,0.0570121951219512
+clinc,learned verifier,0.825,0.0586363636363636
+clinc,learned verifier,0.83,0.059789156626506
+clinc,learned verifier,0.835,0.0604790419161676
+clinc,learned verifier,0.84,0.0625
+clinc,learned verifier,0.845,0.0639053254437869
+clinc,learned verifier,0.85,0.0658823529411764
+clinc,learned verifier,0.855,0.0673976608187134
+clinc,learned verifier,0.86,0.0690406976744186
+clinc,learned verifier,0.865,0.0708092485549133
+clinc,learned verifier,0.87,0.0725574712643678
+clinc,learned verifier,0.875,0.0744285714285714
+clinc,learned verifier,0.88,0.0761363636363636
+clinc,learned verifier,0.885,0.0782485875706214
+clinc,learned verifier,0.89,0.0796348314606741
+clinc,learned verifier,0.895,0.0819832402234636
+clinc,learned verifier,0.9,0.08375
+clinc,learned verifier,0.905,0.086049723756906
+clinc,learned verifier,0.91,0.0873626373626373
+clinc,learned verifier,0.915,0.0889344262295082
+clinc,learned verifier,0.92,0.0914402173913043
+clinc,learned verifier,0.925,0.0939189189189189
+clinc,learned verifier,0.93,0.0961021505376344
+clinc,learned verifier,0.935,0.0985294117647058
+clinc,learned verifier,0.94,0.1006648936170212
+clinc,learned verifier,0.945,0.1023809523809523
+clinc,learned verifier,0.95,0.1047368421052631
+clinc,learned verifier,0.955,0.1071989528795811
+clinc,learned verifier,0.96,0.1102864583333333
+clinc,learned verifier,0.965,0.1134715025906735
+clinc,learned verifier,0.97,0.116881443298969
+clinc,learned verifier,0.975,0.1202564102564102
+clinc,learned verifier,0.98,0.1243622448979591
+clinc,learned verifier,0.985,0.1274111675126903
+clinc,learned verifier,0.99,0.1314393939393939
+clinc,learned verifier,0.995,0.1353015075376884
+clinc,learned verifier,1.0,0.139
+clinc,similarity + guard,0.005,0.0
+clinc,similarity + guard,0.01,0.0
+clinc,similarity + guard,0.015,0.0
+clinc,similarity + guard,0.02,0.00625
+clinc,similarity + guard,0.025,0.005
+clinc,similarity + guard,0.03,0.004166666666666667
+clinc,similarity + guard,0.035,0.0035714285714285713
+clinc,similarity + guard,0.04,0.003125
+clinc,similarity + guard,0.045,0.002777777777777778
+clinc,similarity + guard,0.05,0.0025
+clinc,similarity + guard,0.055,0.0022727272727272726
+clinc,similarity + guard,0.06,0.0020833333333333333
+clinc,similarity + guard,0.065,0.0019230769230769232
+clinc,similarity + guard,0.07,0.0017857142857142857
+clinc,similarity + guard,0.075,0.0016666666666666668
+clinc,similarity + guard,0.08,0.0015625
+clinc,similarity + guard,0.085,0.0014705882352941176
+clinc,similarity + guard,0.09,0.002777777777777778
+clinc,similarity + guard,0.095,0.003947368421052632
+clinc,similarity + guard,0.1,0.005
+clinc,similarity + guard,0.105,0.004761904761904762
+clinc,similarity + guard,0.11,0.004545454545454545
+clinc,similarity + guard,0.115,0.004347826086956522
+clinc,similarity + guard,0.12,0.004166666666666667
+clinc,similarity + guard,0.125,0.004
+clinc,similarity + guard,0.13,0.0038461538461538464
+clinc,similarity + guard,0.135,0.003703703703703704
+clinc,similarity + guard,0.14,0.005357142857142857
+clinc,similarity + guard,0.145,0.005172413793103448
+clinc,similarity + guard,0.15,0.005
+clinc,similarity + guard,0.155,0.004838709677419355
+clinc,similarity + guard,0.16,0.0046875
+clinc,similarity + guard,0.165,0.004545454545454545
+clinc,similarity + guard,0.17,0.004411764705882353
+clinc,similarity + guard,0.175,0.004285714285714286
+clinc,similarity + guard,0.18,0.004166666666666667
+clinc,similarity + guard,0.185,0.004054054054054054
+clinc,similarity + guard,0.19,0.003947368421052632
+clinc,similarity + guard,0.195,0.0038461538461538464
+clinc,similarity + guard,0.2,0.00375
+clinc,similarity + guard,0.205,0.003658536585365854
+clinc,similarity + guard,0.21,0.004166666666666667
+clinc,similarity + guard,0.215,0.004651162790697674
+clinc,similarity + guard,0.22,0.004545454545454545
+clinc,similarity + guard,0.225,0.0044444444444444444
+clinc,similarity + guard,0.23,0.004347826086956522
+clinc,similarity + guard,0.235,0.0047872340425531915
+clinc,similarity + guard,0.24,0.005208333333333333
+clinc,similarity + guard,0.245,0.00510204081632653
+clinc,similarity + guard,0.25,0.005
+clinc,similarity + guard,0.255,0.004901960784313725
+clinc,similarity + guard,0.26,0.005288461538461539
+clinc,similarity + guard,0.265,0.005188679245283019
+clinc,similarity + guard,0.27,0.005555555555555556
+clinc,similarity + guard,0.275,0.006363636363636364
+clinc,similarity + guard,0.28,0.007142857142857143
+clinc,similarity + guard,0.285,0.007456140350877193
+clinc,similarity + guard,0.29,0.007758620689655172
+clinc,similarity + guard,0.295,0.007627118644067797
+clinc,similarity + guard,0.3,0.007916666666666667
+clinc,similarity + guard,0.305,0.00819672131147541
+clinc,similarity + guard,0.31,0.008467741935483872
+clinc,similarity + guard,0.315,0.00873015873015873
+clinc,similarity + guard,0.32,0.008984375
+clinc,similarity + guard,0.325,0.008846153846153846
+clinc,similarity + guard,0.33,0.008712121212121213
+clinc,similarity + guard,0.335,0.008955223880597015
+clinc,similarity + guard,0.34,0.009558823529411765
+clinc,similarity + guard,0.345,0.010869565217391304
+clinc,similarity + guard,0.35,0.011428571428571429
+clinc,similarity + guard,0.355,0.01267605633802817
+clinc,similarity + guard,0.36,0.012847222222222222
+clinc,similarity + guard,0.365,0.012671232876712329
+clinc,similarity + guard,0.37,0.012837837837837839
+clinc,similarity + guard,0.375,0.013
+clinc,similarity + guard,0.38,0.014144736842105264
+clinc,similarity + guard,0.385,0.014285714285714285
+clinc,similarity + guard,0.39,0.014423076923076924
+clinc,similarity + guard,0.395,0.015189873417721518
+clinc,similarity + guard,0.4,0.015625
+clinc,similarity + guard,0.405,0.016049382716049384
+clinc,similarity + guard,0.41,0.015853658536585366
+clinc,similarity + guard,0.415,0.016265060240963854
+clinc,similarity + guard,0.42,0.01636904761904762
+clinc,similarity + guard,0.425,0.016176470588235296
+clinc,similarity + guard,0.43,0.016569767441860464
+clinc,similarity + guard,0.435,0.016379310344827588
+clinc,similarity + guard,0.44,0.01619318181818182
+clinc,similarity + guard,0.445,0.016292134831460674
+clinc,similarity + guard,0.45,0.016666666666666666
+clinc,similarity + guard,0.455,0.01703296703296703
+clinc,similarity + guard,0.46,0.01684782608695652
+clinc,similarity + guard,0.465,0.01747311827956989
+clinc,similarity + guard,0.47,0.018085106382978722
+clinc,similarity + guard,0.475,0.018947368421052633
+clinc,similarity + guard,0.48,0.019010416666666665
+clinc,similarity + guard,0.485,0.019845360824742267
+clinc,similarity + guard,0.49,0.020918367346938777
+clinc,similarity + guard,0.495,0.021212121212121213
+clinc,similarity + guard,0.5,0.022
+clinc,similarity + guard,0.505,0.022524752475247524
+clinc,similarity + guard,0.51,0.023284313725490197
+clinc,similarity + guard,0.515,0.02378640776699029
+clinc,similarity + guard,0.52,0.02451923076923077
+clinc,similarity + guard,0.525,0.024761904761904763
+clinc,similarity + guard,0.53,0.024764150943396228
+clinc,similarity + guard,0.535,0.025934579439252335
+clinc,similarity + guard,0.54,0.02638888888888889
+clinc,similarity + guard,0.545,0.027293577981651378
+clinc,similarity + guard,0.55,0.027954545454545454
+clinc,similarity + guard,0.555,0.027927927927927927
+clinc,similarity + guard,0.56,0.029464285714285714
+clinc,similarity + guard,0.565,0.030309734513274338
+clinc,similarity + guard,0.57,0.032017543859649125
+clinc,similarity + guard,0.575,0.03304347826086956
+clinc,similarity + guard,0.58,0.03362068965517241
+clinc,similarity + guard,0.585,0.033547008547008546
+clinc,similarity + guard,0.59,0.034957627118644065
+clinc,similarity + guard,0.595,0.03571428571428571
+clinc,similarity + guard,0.6,0.036458333333333336
+clinc,similarity + guard,0.605,0.037396694214876035
+clinc,similarity + guard,0.61,0.038524590163934426
+clinc,similarity + guard,0.615,0.03943089430894309
+clinc,similarity + guard,0.62,0.0407258064516129
+clinc,similarity + guard,0.625,0.0426
+clinc,similarity + guard,0.63,0.04365079365079365
+clinc,similarity + guard,0.635,0.04488188976377953
+clinc,similarity + guard,0.64,0.04609375
+clinc,similarity + guard,0.645,0.04709302325581395
+clinc,similarity + guard,0.65,0.04807692307692308
+clinc,similarity + guard,0.655,0.04942748091603053
+clinc,similarity + guard,0.66,0.05056818181818182
+clinc,similarity + guard,0.665,0.05206766917293233
+clinc,similarity + guard,0.67,0.05373134328358209
+clinc,similarity + guard,0.675,0.055185185185185184
+clinc,similarity + guard,0.68,0.057352941176470586
+clinc,similarity + guard,0.685,0.05930656934306569
+clinc,similarity + guard,0.69,0.06105072463768116
+clinc,similarity + guard,0.695,0.06276978417266187
+clinc,similarity + guard,0.7,0.06464285714285714
+clinc,similarity + guard,0.705,0.06542553191489361
+clinc,similarity + guard,0.71,0.06672535211267605
+clinc,similarity + guard,0.715,0.06835664335664336
+clinc,similarity + guard,0.72,0.06961805555555556
+clinc,similarity + guard,0.725,0.07137931034482758
+clinc,similarity + guard,0.73,0.0738013698630137
+clinc,similarity + guard,0.735,0.0760204081632653
+clinc,similarity + guard,0.74,0.0785472972972973
+clinc,similarity + guard,0.745,0.08120805369127516
+clinc,similarity + guard,0.75,0.08333333333333333
+clinc,similarity + guard,0.755,0.0857615894039735
+clinc,similarity + guard,0.76,0.08782894736842105
+clinc,similarity + guard,0.765,0.08905228758169935
+clinc,similarity + guard,0.77,0.09155844155844156
+clinc,similarity + guard,0.775,0.09435483870967742
+clinc,similarity + guard,0.78,0.09727564102564103
+clinc,similarity + guard,0.785,0.10063694267515924
+clinc,similarity + guard,0.79,0.10395569620253164
+clinc,similarity + guard,0.795,0.10723270440251573
+clinc,similarity + guard,0.8,0.1115625
+clinc,similarity + guard,0.805,0.11490683229813664
+clinc,similarity + guard,0.81,0.11959876543209877
+clinc,similarity + guard,0.815,0.12423312883435583
+hwu,similarity,0.005,0.075
+hwu,similarity,0.01,0.075
+hwu,similarity,0.015,0.0833333333333333
+hwu,similarity,0.02,0.10625
+hwu,similarity,0.025,0.115
+hwu,similarity,0.03,0.1208333333333333
+hwu,similarity,0.035,0.1285714285714285
+hwu,similarity,0.04,0.13125
+hwu,similarity,0.045,0.1305555555555555
+hwu,similarity,0.05,0.1375
+hwu,similarity,0.055,0.1477272727272727
+hwu,similarity,0.06,0.14375
+hwu,similarity,0.065,0.15
+hwu,similarity,0.07,0.1535714285714285
+hwu,similarity,0.075,0.1616666666666666
+hwu,similarity,0.08,0.16875
+hwu,similarity,0.085,0.1735294117647058
+hwu,similarity,0.09,0.1777777777777777
+hwu,similarity,0.095,0.1789473684210526
+hwu,similarity,0.1,0.1825
+hwu,similarity,0.105,0.1880952380952381
+hwu,similarity,0.11,0.1886363636363636
+hwu,similarity,0.115,0.1923913043478261
+hwu,similarity,0.12,0.2
+hwu,similarity,0.125,0.203
+hwu,similarity,0.13,0.2048076923076923
+hwu,similarity,0.135,0.2092592592592592
+hwu,similarity,0.14,0.2116071428571428
+hwu,similarity,0.145,0.2129310344827586
+hwu,similarity,0.15,0.2158333333333333
+hwu,similarity,0.155,0.2161290322580645
+hwu,similarity,0.16,0.215625
+hwu,similarity,0.165,0.2189393939393939
+hwu,similarity,0.17,0.2235294117647059
+hwu,similarity,0.175,0.2235714285714285
+hwu,similarity,0.18,0.225
+hwu,similarity,0.185,0.229054054054054
+hwu,similarity,0.19,0.2322368421052631
+hwu,similarity,0.195,0.2333333333333333
+hwu,similarity,0.2,0.23625
+hwu,similarity,0.205,0.2390243902439024
+hwu,similarity,0.21,0.244047619047619
+hwu,similarity,0.215,0.2470930232558139
+hwu,similarity,0.22,0.2511363636363636
+hwu,similarity,0.225,0.255
+hwu,similarity,0.23,0.2565217391304348
+hwu,similarity,0.235,0.2585106382978723
+hwu,similarity,0.24,0.2583333333333333
+hwu,similarity,0.245,0.2576530612244898
+hwu,similarity,0.25,0.2625
+hwu,similarity,0.255,0.2651960784313725
+hwu,similarity,0.26,0.2721153846153846
+hwu,similarity,0.265,0.2740566037735849
+hwu,similarity,0.27,0.2768518518518518
+hwu,similarity,0.275,0.2768181818181818
+hwu,similarity,0.28,0.2808035714285714
+hwu,similarity,0.285,0.281578947368421
+hwu,similarity,0.29,0.2857758620689655
+hwu,similarity,0.295,0.2889830508474576
+hwu,similarity,0.3,0.29
+hwu,similarity,0.305,0.2926229508196721
+hwu,similarity,0.31,0.2959677419354838
+hwu,similarity,0.315,0.2968253968253968
+hwu,similarity,0.32,0.30078125
+hwu,similarity,0.325,0.3034615384615384
+hwu,similarity,0.33,0.3079545454545455
+hwu,similarity,0.335,0.3115671641791044
+hwu,similarity,0.34,0.3139705882352941
+hwu,similarity,0.345,0.3152173913043478
+hwu,similarity,0.35,0.3203571428571428
+hwu,similarity,0.355,0.3232394366197183
+hwu,similarity,0.36,0.3263888888888889
+hwu,similarity,0.365,0.3280821917808219
+hwu,similarity,0.37,0.3280405405405405
+hwu,similarity,0.375,0.3316666666666666
+hwu,similarity,0.38,0.3351973684210526
+hwu,similarity,0.385,0.3383116883116883
+hwu,similarity,0.39,0.3397435897435897
+hwu,similarity,0.395,0.3430379746835443
+hwu,similarity,0.4,0.34375
+hwu,similarity,0.405,0.3462962962962962
+hwu,similarity,0.41,0.3490853658536585
+hwu,similarity,0.415,0.3518072289156626
+hwu,similarity,0.42,0.3550595238095238
+hwu,similarity,0.425,0.358235294117647
+hwu,similarity,0.43,0.3598837209302326
+hwu,similarity,0.435,0.3635057471264368
+hwu,similarity,0.44,0.3667613636363636
+hwu,similarity,0.445,0.3688202247191011
+hwu,similarity,0.45,0.3713888888888889
+hwu,similarity,0.455,0.375
+hwu,similarity,0.46,0.377445652173913
+hwu,similarity,0.465,0.3801075268817204
+hwu,similarity,0.47,0.3827127659574468
+hwu,similarity,0.475,0.3860526315789473
+hwu,similarity,0.48,0.38828125
+hwu,similarity,0.485,0.3904639175257732
+hwu,similarity,0.49,0.3915816326530612
+hwu,similarity,0.495,0.3931818181818182
+hwu,similarity,0.5,0.39625
+hwu,similarity,0.505,0.399009900990099
+hwu,similarity,0.51,0.4017156862745098
+hwu,similarity,0.515,0.4043689320388349
+hwu,similarity,0.52,0.4064903846153846
+hwu,similarity,0.525,0.4076190476190476
+hwu,similarity,0.53,0.410377358490566
+hwu,similarity,0.535,0.4123831775700934
+hwu,similarity,0.54,0.4145833333333333
+hwu,similarity,0.545,0.416743119266055
+hwu,similarity,0.55,0.4177272727272727
+hwu,similarity,0.555,0.4213963963963964
+hwu,similarity,0.56,0.4236607142857143
+hwu,similarity,0.565,0.4258849557522124
+hwu,similarity,0.57,0.4267543859649123
+hwu,similarity,0.575,0.4291304347826087
+hwu,similarity,0.58,0.4299568965517241
+hwu,similarity,0.585,0.4314102564102564
+hwu,similarity,0.59,0.4341101694915254
+hwu,similarity,0.595,0.4352941176470588
+hwu,similarity,0.6,0.43625
+hwu,similarity,0.605,0.4380165289256198
+hwu,similarity,0.61,0.4401639344262295
+hwu,similarity,0.615,0.4422764227642276
+hwu,similarity,0.62,0.444758064516129
+hwu,similarity,0.625,0.4462
+hwu,similarity,0.63,0.4486111111111111
+hwu,similarity,0.635,0.4511811023622047
+hwu,similarity,0.64,0.4533203125
+hwu,similarity,0.645,0.4554263565891472
+hwu,similarity,0.65,0.4575
+hwu,similarity,0.655,0.4604961832061068
+hwu,similarity,0.66,0.4628787878787879
+hwu,similarity,0.665,0.4648496240601504
+hwu,similarity,0.67,0.4671641791044776
+hwu,similarity,0.675,0.4694444444444444
+hwu,similarity,0.68,0.472610294117647
+hwu,similarity,0.685,0.4751824817518248
+hwu,similarity,0.69,0.4771739130434783
+hwu,similarity,0.695,0.4794964028776978
+hwu,similarity,0.7,0.4814285714285714
+hwu,similarity,0.705,0.4836879432624113
+hwu,similarity,0.71,0.4855633802816901
+hwu,similarity,0.715,0.4881118881118881
+hwu,similarity,0.72,0.490625
+hwu,similarity,0.725,0.4932758620689655
+hwu,similarity,0.73,0.4955479452054794
+hwu,similarity,0.735,0.4974489795918367
+hwu,similarity,0.74,0.4993243243243243
+hwu,similarity,0.745,0.5011744966442953
+hwu,similarity,0.75,0.5035
+hwu,similarity,0.755,0.5052980132450331
+hwu,similarity,0.76,0.5074013157894737
+hwu,similarity,0.765,0.5099673202614379
+hwu,similarity,0.77,0.5121753246753247
+hwu,similarity,0.775,0.5145161290322581
+hwu,similarity,0.78,0.5160256410256411
+hwu,similarity,0.785,0.5179936305732484
+hwu,similarity,0.79,0.5193037974683544
+hwu,similarity,0.795,0.5215408805031446
+hwu,similarity,0.8,0.52328125
+hwu,similarity,0.805,0.5256211180124224
+hwu,similarity,0.81,0.5277777777777778
+hwu,similarity,0.815,0.5289877300613497
+hwu,similarity,0.82,0.5307926829268292
+hwu,similarity,0.825,0.5328787878787878
+hwu,similarity,0.83,0.534487951807229
+hwu,similarity,0.835,0.5359281437125748
+hwu,similarity,0.84,0.5375
+hwu,similarity,0.845,0.5393491124260354
+hwu,similarity,0.85,0.5413235294117648
+hwu,similarity,0.855,0.5435672514619883
+hwu,similarity,0.86,0.545639534883721
+hwu,similarity,0.865,0.5471098265895954
+hwu,similarity,0.87,0.5489942528735632
+hwu,similarity,0.875,0.5511428571428572
+hwu,similarity,0.88,0.5528409090909091
+hwu,similarity,0.885,0.5546610169491526
+hwu,similarity,0.89,0.5558988764044944
+hwu,similarity,0.895,0.5578212290502793
+hwu,similarity,0.9,0.56
+hwu,similarity,0.905,0.5620165745856354
+hwu,similarity,0.91,0.5641483516483516
+hwu,similarity,0.915,0.5658469945355191
+hwu,similarity,0.92,0.5677989130434783
+hwu,similarity,0.925,0.5694594594594594
+hwu,similarity,0.93,0.5711021505376344
+hwu,similarity,0.935,0.5731283422459893
+hwu,similarity,0.94,0.5751329787234043
+hwu,similarity,0.945,0.5772486772486772
+hwu,similarity,0.95,0.5794736842105264
+hwu,similarity,0.955,0.581282722513089
+hwu,similarity,0.96,0.5830729166666667
+hwu,similarity,0.965,0.5849740932642487
+hwu,similarity,0.97,0.5868556701030928
+hwu,similarity,0.975,0.588974358974359
+hwu,similarity,0.98,0.590688775510204
+hwu,similarity,0.985,0.5923857868020305
+hwu,similarity,0.99,0.5940656565656566
+hwu,similarity,0.995,0.5956030150753768
+hwu,similarity,1.0,0.5975
+hwu,cross-encoder,0.005,0.25
+hwu,cross-encoder,0.01,0.25
+hwu,cross-encoder,0.015,0.2333333333333333
+hwu,cross-encoder,0.02,0.225
+hwu,cross-encoder,0.025,0.23
+hwu,cross-encoder,0.03,0.2416666666666666
+hwu,cross-encoder,0.035,0.2321428571428571
+hwu,cross-encoder,0.04,0.246875
+hwu,cross-encoder,0.045,0.2555555555555555
+hwu,cross-encoder,0.05,0.24
+hwu,cross-encoder,0.055,0.2340909090909091
+hwu,cross-encoder,0.06,0.2354166666666666
+hwu,cross-encoder,0.065,0.2365384615384615
+hwu,cross-encoder,0.07,0.2410714285714285
+hwu,cross-encoder,0.075,0.2366666666666666
+hwu,cross-encoder,0.08,0.2421875
+hwu,cross-encoder,0.085,0.2455882352941176
+hwu,cross-encoder,0.09,0.2527777777777777
+hwu,cross-encoder,0.095,0.2565789473684211
+hwu,cross-encoder,0.1,0.2625
+hwu,cross-encoder,0.105,0.2666666666666666
+hwu,cross-encoder,0.11,0.2659090909090909
+hwu,cross-encoder,0.115,0.2673913043478261
+hwu,cross-encoder,0.12,0.2645833333333333
+hwu,cross-encoder,0.125,0.263
+hwu,cross-encoder,0.13,0.2673076923076923
+hwu,cross-encoder,0.135,0.2731481481481481
+hwu,cross-encoder,0.14,0.275
+hwu,cross-encoder,0.145,0.2793103448275862
+hwu,cross-encoder,0.15,0.2816666666666667
+hwu,cross-encoder,0.155,0.2854838709677419
+hwu,cross-encoder,0.16,0.28828125
+hwu,cross-encoder,0.165,0.2946969696969697
+hwu,cross-encoder,0.17,0.3
+hwu,cross-encoder,0.175,0.3021428571428571
+hwu,cross-encoder,0.18,0.3041666666666666
+hwu,cross-encoder,0.185,0.3067567567567567
+hwu,cross-encoder,0.19,0.3085526315789473
+hwu,cross-encoder,0.195,0.3128205128205128
+hwu,cross-encoder,0.2,0.31125
+hwu,cross-encoder,0.205,0.3182926829268293
+hwu,cross-encoder,0.21,0.3208333333333333
+hwu,cross-encoder,0.215,0.325
+hwu,cross-encoder,0.22,0.3255681818181818
+hwu,cross-encoder,0.225,0.3288888888888889
+hwu,cross-encoder,0.23,0.3298913043478261
+hwu,cross-encoder,0.235,0.3335106382978723
+hwu,cross-encoder,0.24,0.3369791666666666
+hwu,cross-encoder,0.245,0.3387755102040816
+hwu,cross-encoder,0.25,0.342
+hwu,cross-encoder,0.255,0.3436274509803921
+hwu,cross-encoder,0.26,0.34375
+hwu,cross-encoder,0.265,0.3452830188679245
+hwu,cross-encoder,0.27,0.3481481481481481
+hwu,cross-encoder,0.275,0.3495454545454545
+hwu,cross-encoder,0.28,0.35
+hwu,cross-encoder,0.285,0.3543859649122807
+hwu,cross-encoder,0.29,0.3560344827586207
+hwu,cross-encoder,0.295,0.3601694915254237
+hwu,cross-encoder,0.3,0.3629166666666666
+hwu,cross-encoder,0.305,0.3651639344262295
+hwu,cross-encoder,0.31,0.3681451612903226
+hwu,cross-encoder,0.315,0.3702380952380952
+hwu,cross-encoder,0.32,0.37109375
+hwu,cross-encoder,0.325,0.3746153846153846
+hwu,cross-encoder,0.33,0.3772727272727272
+hwu,cross-encoder,0.335,0.3809701492537313
+hwu,cross-encoder,0.34,0.3827205882352941
+hwu,cross-encoder,0.345,0.3855072463768116
+hwu,cross-encoder,0.35,0.3871428571428571
+hwu,cross-encoder,0.355,0.3915492957746478
+hwu,cross-encoder,0.36,0.3940972222222222
+hwu,cross-encoder,0.365,0.3945205479452054
+hwu,cross-encoder,0.37,0.3949324324324324
+hwu,cross-encoder,0.375,0.3956666666666666
+hwu,cross-encoder,0.38,0.3976973684210526
+hwu,cross-encoder,0.385,0.4016233766233766
+hwu,cross-encoder,0.39,0.4019230769230769
+hwu,cross-encoder,0.395,0.4037974683544303
+hwu,cross-encoder,0.4,0.406875
+hwu,cross-encoder,0.405,0.4080246913580247
+hwu,cross-encoder,0.41,0.4088414634146341
+hwu,cross-encoder,0.415,0.4105421686746988
+hwu,cross-encoder,0.42,0.4125
+hwu,cross-encoder,0.425,0.4147058823529412
+hwu,cross-encoder,0.43,0.4165697674418605
+hwu,cross-encoder,0.435,0.4189655172413793
+hwu,cross-encoder,0.44,0.4201704545454545
+hwu,cross-encoder,0.445,0.4213483146067415
+hwu,cross-encoder,0.45,0.4238888888888888
+hwu,cross-encoder,0.455,0.4252747252747252
+hwu,cross-encoder,0.46,0.4277173913043478
+hwu,cross-encoder,0.465,0.4284946236559139
+hwu,cross-encoder,0.47,0.4295212765957447
+hwu,cross-encoder,0.475,0.4310526315789473
+hwu,cross-encoder,0.48,0.43203125
+hwu,cross-encoder,0.485,0.4335051546391752
+hwu,cross-encoder,0.49,0.435204081632653
+hwu,cross-encoder,0.495,0.4371212121212121
+hwu,cross-encoder,0.5,0.439
+hwu,cross-encoder,0.505,0.4403465346534653
+hwu,cross-encoder,0.51,0.442156862745098
+hwu,cross-encoder,0.515,0.4444174757281553
+hwu,cross-encoder,0.52,0.4456730769230769
+hwu,cross-encoder,0.525,0.4476190476190476
+hwu,cross-encoder,0.53,0.4481132075471698
+hwu,cross-encoder,0.535,0.4490654205607476
+hwu,cross-encoder,0.54,0.4502314814814814
+hwu,cross-encoder,0.545,0.4502293577981651
+hwu,cross-encoder,0.55,0.4513636363636363
+hwu,cross-encoder,0.555,0.4531531531531531
+hwu,cross-encoder,0.56,0.4553571428571428
+hwu,cross-encoder,0.565,0.4573008849557522
+hwu,cross-encoder,0.57,0.4581140350877193
+hwu,cross-encoder,0.575,0.46
+hwu,cross-encoder,0.58,0.4605603448275862
+hwu,cross-encoder,0.585,0.4615384615384615
+hwu,cross-encoder,0.59,0.461864406779661
+hwu,cross-encoder,0.595,0.4642857142857143
+hwu,cross-encoder,0.6,0.465625
+hwu,cross-encoder,0.605,0.4673553719008264
+hwu,cross-encoder,0.61,0.4700819672131147
+hwu,cross-encoder,0.615,0.4723577235772357
+hwu,cross-encoder,0.62,0.473991935483871
+hwu,cross-encoder,0.625,0.4752
+hwu,cross-encoder,0.63,0.4773809523809524
+hwu,cross-encoder,0.635,0.4791338582677165
+hwu,cross-encoder,0.64,0.4810546875
+hwu,cross-encoder,0.645,0.4823643410852713
+hwu,cross-encoder,0.65,0.4838461538461538
+hwu,cross-encoder,0.655,0.4853053435114504
+hwu,cross-encoder,0.66,0.487310606060606
+hwu,cross-encoder,0.665,0.4890977443609022
+hwu,cross-encoder,0.67,0.4904850746268657
+hwu,cross-encoder,0.675,0.4925925925925926
+hwu,cross-encoder,0.68,0.4952205882352941
+hwu,cross-encoder,0.685,0.4967153284671532
+hwu,cross-encoder,0.69,0.4980072463768116
+hwu,cross-encoder,0.695,0.4994604316546762
+hwu,cross-encoder,0.7,0.5010714285714286
+hwu,cross-encoder,0.705,0.5028368794326241
+hwu,cross-encoder,0.71,0.5054577464788732
+hwu,cross-encoder,0.715,0.5062937062937063
+hwu,cross-encoder,0.72,0.5076388888888889
+hwu,cross-encoder,0.725,0.5094827586206897
+hwu,cross-encoder,0.73,0.510445205479452
+hwu,cross-encoder,0.735,0.5113945578231293
+hwu,cross-encoder,0.74,0.5125
+hwu,cross-encoder,0.745,0.5149328859060402
+hwu,cross-encoder,0.75,0.5166666666666667
+hwu,cross-encoder,0.755,0.5183774834437086
+hwu,cross-encoder,0.76,0.5195723684210526
+hwu,cross-encoder,0.765,0.5209150326797386
+hwu,cross-encoder,0.77,0.5224025974025974
+hwu,cross-encoder,0.775,0.5238709677419355
+hwu,cross-encoder,0.78,0.5254807692307693
+hwu,cross-encoder,0.785,0.5267515923566879
+hwu,cross-encoder,0.79,0.5280063291139241
+hwu,cross-encoder,0.795,0.5294025157232705
+hwu,cross-encoder,0.8,0.53140625
+hwu,cross-encoder,0.805,0.5330745341614906
+hwu,cross-encoder,0.81,0.5347222222222222
+hwu,cross-encoder,0.815,0.5354294478527607
+hwu,cross-encoder,0.82,0.536890243902439
+hwu,cross-encoder,0.825,0.5387878787878788
+hwu,cross-encoder,0.83,0.5399096385542169
+hwu,cross-encoder,0.835,0.5411676646706587
+hwu,cross-encoder,0.84,0.5424107142857143
+hwu,cross-encoder,0.845,0.5440828402366864
+hwu,cross-encoder,0.85,0.5448529411764705
+hwu,cross-encoder,0.855,0.5466374269005848
+hwu,cross-encoder,0.86,0.5488372093023256
+hwu,cross-encoder,0.865,0.5502890173410404
+hwu,cross-encoder,0.87,0.551867816091954
+hwu,cross-encoder,0.875,0.5534285714285714
+hwu,cross-encoder,0.88,0.5546875
+hwu,cross-encoder,0.885,0.556497175141243
+hwu,cross-encoder,0.89,0.5585674157303371
+hwu,cross-encoder,0.895,0.5606145251396648
+hwu,cross-encoder,0.9,0.5618055555555556
+hwu,cross-encoder,0.905,0.5632596685082873
+hwu,cross-encoder,0.91,0.5652472527472527
+hwu,cross-encoder,0.915,0.5672131147540984
+hwu,cross-encoder,0.92,0.5691576086956521
+hwu,cross-encoder,0.925,0.5712162162162162
+hwu,cross-encoder,0.93,0.5723118279569892
+hwu,cross-encoder,0.935,0.574331550802139
+hwu,cross-encoder,0.94,0.5761968085106383
+hwu,cross-encoder,0.945,0.5775132275132275
+hwu,cross-encoder,0.95,0.5797368421052631
+hwu,cross-encoder,0.955,0.581413612565445
+hwu,cross-encoder,0.96,0.583203125
+hwu,cross-encoder,0.965,0.5849740932642487
+hwu,cross-encoder,0.97,0.5867268041237114
+hwu,cross-encoder,0.975,0.5883333333333334
+hwu,cross-encoder,0.98,0.5900510204081633
+hwu,cross-encoder,0.985,0.5918781725888325
+hwu,cross-encoder,0.99,0.5936868686868687
+hwu,cross-encoder,0.995,0.5956030150753768
+hwu,cross-encoder,1.0,0.5975
+hwu,"learned, no cross-encoder",0.005,0.1
+hwu,"learned, no cross-encoder",0.01,0.0875
+hwu,"learned, no cross-encoder",0.015,0.0916666666666666
+hwu,"learned, no cross-encoder",0.02,0.10625
+hwu,"learned, no cross-encoder",0.025,0.13
+hwu,"learned, no cross-encoder",0.03,0.125
+hwu,"learned, no cross-encoder",0.035,0.1321428571428571
+hwu,"learned, no cross-encoder",0.04,0.134375
+hwu,"learned, no cross-encoder",0.045,0.1388888888888889
+hwu,"learned, no cross-encoder",0.05,0.1375
+hwu,"learned, no cross-encoder",0.055,0.1363636363636363
+hwu,"learned, no cross-encoder",0.06,0.13125
+hwu,"learned, no cross-encoder",0.065,0.1346153846153846
+hwu,"learned, no cross-encoder",0.07,0.1357142857142857
+hwu,"learned, no cross-encoder",0.075,0.1433333333333333
+hwu,"learned, no cross-encoder",0.08,0.15
+hwu,"learned, no cross-encoder",0.085,0.15
+hwu,"learned, no cross-encoder",0.09,0.1527777777777778
+hwu,"learned, no cross-encoder",0.095,0.1578947368421052
+hwu,"learned, no cross-encoder",0.1,0.1575
+hwu,"learned, no cross-encoder",0.105,0.1595238095238095
+hwu,"learned, no cross-encoder",0.11,0.1602272727272727
+hwu,"learned, no cross-encoder",0.115,0.1608695652173913
+hwu,"learned, no cross-encoder",0.12,0.1625
+hwu,"learned, no cross-encoder",0.125,0.16
+hwu,"learned, no cross-encoder",0.13,0.1605769230769231
+hwu,"learned, no cross-encoder",0.135,0.1592592592592592
+hwu,"learned, no cross-encoder",0.14,0.1589285714285714
+hwu,"learned, no cross-encoder",0.145,0.1620689655172413
+hwu,"learned, no cross-encoder",0.15,0.1616666666666666
+hwu,"learned, no cross-encoder",0.155,0.1612903225806451
+hwu,"learned, no cross-encoder",0.16,0.1640625
+hwu,"learned, no cross-encoder",0.165,0.1643939393939394
+hwu,"learned, no cross-encoder",0.17,0.1683823529411764
+hwu,"learned, no cross-encoder",0.175,0.1692857142857143
+hwu,"learned, no cross-encoder",0.18,0.1694444444444444
+hwu,"learned, no cross-encoder",0.185,0.1716216216216216
+hwu,"learned, no cross-encoder",0.19,0.1736842105263158
+hwu,"learned, no cross-encoder",0.195,0.175
+hwu,"learned, no cross-encoder",0.2,0.175625
+hwu,"learned, no cross-encoder",0.205,0.1798780487804878
+hwu,"learned, no cross-encoder",0.21,0.1809523809523809
+hwu,"learned, no cross-encoder",0.215,0.1837209302325581
+hwu,"learned, no cross-encoder",0.22,0.1835227272727272
+hwu,"learned, no cross-encoder",0.225,0.1866666666666666
+hwu,"learned, no cross-encoder",0.23,0.1896739130434782
+hwu,"learned, no cross-encoder",0.235,0.1914893617021276
+hwu,"learned, no cross-encoder",0.24,0.190625
+hwu,"learned, no cross-encoder",0.245,0.1943877551020408
+hwu,"learned, no cross-encoder",0.25,0.1955
+hwu,"learned, no cross-encoder",0.255,0.1955882352941176
+hwu,"learned, no cross-encoder",0.26,0.198076923076923
+hwu,"learned, no cross-encoder",0.265,0.2014150943396226
+hwu,"learned, no cross-encoder",0.27,0.2023148148148148
+hwu,"learned, no cross-encoder",0.275,0.205
+hwu,"learned, no cross-encoder",0.28,0.2102678571428571
+hwu,"learned, no cross-encoder",0.285,0.2144736842105263
+hwu,"learned, no cross-encoder",0.29,0.2163793103448275
+hwu,"learned, no cross-encoder",0.295,0.2199152542372881
+hwu,"learned, no cross-encoder",0.3,0.2233333333333333
+hwu,"learned, no cross-encoder",0.305,0.2258196721311475
+hwu,"learned, no cross-encoder",0.31,0.2282258064516129
+hwu,"learned, no cross-encoder",0.315,0.2301587301587301
+hwu,"learned, no cross-encoder",0.32,0.233984375
+hwu,"learned, no cross-encoder",0.325,0.2365384615384615
+hwu,"learned, no cross-encoder",0.33,0.2386363636363636
+hwu,"learned, no cross-encoder",0.335,0.2421641791044776
+hwu,"learned, no cross-encoder",0.34,0.2433823529411764
+hwu,"learned, no cross-encoder",0.345,0.2471014492753623
+hwu,"learned, no cross-encoder",0.35,0.2507142857142857
+hwu,"learned, no cross-encoder",0.355,0.2524647887323943
+hwu,"learned, no cross-encoder",0.36,0.2555555555555555
+hwu,"learned, no cross-encoder",0.365,0.2589041095890411
+hwu,"learned, no cross-encoder",0.37,0.2628378378378378
+hwu,"learned, no cross-encoder",0.375,0.267
+hwu,"learned, no cross-encoder",0.38,0.2710526315789474
+hwu,"learned, no cross-encoder",0.385,0.2753246753246753
+hwu,"learned, no cross-encoder",0.39,0.2788461538461538
+hwu,"learned, no cross-encoder",0.395,0.2806962025316455
+hwu,"learned, no cross-encoder",0.4,0.283125
+hwu,"learned, no cross-encoder",0.405,0.2854938271604938
+hwu,"learned, no cross-encoder",0.41,0.2881097560975609
+hwu,"learned, no cross-encoder",0.415,0.2906626506024096
+hwu,"learned, no cross-encoder",0.42,0.2925595238095238
+hwu,"learned, no cross-encoder",0.425,0.2944117647058824
+hwu,"learned, no cross-encoder",0.43,0.2962209302325581
+hwu,"learned, no cross-encoder",0.435,0.3005747126436782
+hwu,"learned, no cross-encoder",0.44,0.3028409090909091
+hwu,"learned, no cross-encoder",0.445,0.3050561797752809
+hwu,"learned, no cross-encoder",0.45,0.3086111111111111
+hwu,"learned, no cross-encoder",0.455,0.3118131868131868
+hwu,"learned, no cross-encoder",0.46,0.3141304347826087
+hwu,"learned, no cross-encoder",0.465,0.3161290322580645
+hwu,"learned, no cross-encoder",0.47,0.3186170212765957
+hwu,"learned, no cross-encoder",0.475,0.32
+hwu,"learned, no cross-encoder",0.48,0.3223958333333333
+hwu,"learned, no cross-encoder",0.485,0.3247422680412371
+hwu,"learned, no cross-encoder",0.49,0.3260204081632653
+hwu,"learned, no cross-encoder",0.495,0.327020202020202
+hwu,"learned, no cross-encoder",0.5,0.33
+hwu,"learned, no cross-encoder",0.505,0.3329207920792079
+hwu,"learned, no cross-encoder",0.51,0.3362745098039216
+hwu,"learned, no cross-encoder",0.515,0.3390776699029126
+hwu,"learned, no cross-encoder",0.52,0.3420673076923077
+hwu,"learned, no cross-encoder",0.525,0.344047619047619
+hwu,"learned, no cross-encoder",0.53,0.3481132075471698
+hwu,"learned, no cross-encoder",0.535,0.3521028037383177
+hwu,"learned, no cross-encoder",0.54,0.35625
+hwu,"learned, no cross-encoder",0.545,0.3596330275229358
+hwu,"learned, no cross-encoder",0.55,0.3627272727272727
+hwu,"learned, no cross-encoder",0.555,0.3653153153153153
+hwu,"learned, no cross-encoder",0.56,0.3685267857142857
+hwu,"learned, no cross-encoder",0.565,0.3725663716814159
+hwu,"learned, no cross-encoder",0.57,0.3763157894736842
+hwu,"learned, no cross-encoder",0.575,0.3797826086956521
+hwu,"learned, no cross-encoder",0.58,0.3827586206896551
+hwu,"learned, no cross-encoder",0.585,0.3856837606837607
+hwu,"learned, no cross-encoder",0.59,0.3885593220338983
+hwu,"learned, no cross-encoder",0.595,0.3913865546218487
+hwu,"learned, no cross-encoder",0.6,0.395
+hwu,"learned, no cross-encoder",0.605,0.3977272727272727
+hwu,"learned, no cross-encoder",0.61,0.4012295081967213
+hwu,"learned, no cross-encoder",0.615,0.4046747967479674
+hwu,"learned, no cross-encoder",0.62,0.408266129032258
+hwu,"learned, no cross-encoder",0.625,0.411
+hwu,"learned, no cross-encoder",0.63,0.4136904761904761
+hwu,"learned, no cross-encoder",0.635,0.4163385826771653
+hwu,"learned, no cross-encoder",0.64,0.4185546875
+hwu,"learned, no cross-encoder",0.645,0.4220930232558139
+hwu,"learned, no cross-encoder",0.65,0.4255769230769231
+hwu,"learned, no cross-encoder",0.655,0.4286259541984732
+hwu,"learned, no cross-encoder",0.66,0.4320075757575757
+hwu,"learned, no cross-encoder",0.665,0.4343984962406015
+hwu,"learned, no cross-encoder",0.67,0.4375
+hwu,"learned, no cross-encoder",0.675,0.4407407407407407
+hwu,"learned, no cross-encoder",0.68,0.4441176470588235
+hwu,"learned, no cross-encoder",0.685,0.4465328467153284
+hwu,"learned, no cross-encoder",0.69,0.4494565217391304
+hwu,"learned, no cross-encoder",0.695,0.4523381294964029
+hwu,"learned, no cross-encoder",0.7,0.4548214285714286
+hwu,"learned, no cross-encoder",0.705,0.4574468085106383
+hwu,"learned, no cross-encoder",0.71,0.4598591549295774
+hwu,"learned, no cross-encoder",0.715,0.4629370629370629
+hwu,"learned, no cross-encoder",0.72,0.465625
+hwu,"learned, no cross-encoder",0.725,0.4681034482758621
+hwu,"learned, no cross-encoder",0.73,0.4705479452054794
+hwu,"learned, no cross-encoder",0.735,0.4731292517006802
+hwu,"learned, no cross-encoder",0.74,0.4763513513513513
+hwu,"learned, no cross-encoder",0.745,0.4791946308724832
+hwu,"learned, no cross-encoder",0.75,0.482
+hwu,"learned, no cross-encoder",0.755,0.4850993377483443
+hwu,"learned, no cross-encoder",0.76,0.487828947368421
+hwu,"learned, no cross-encoder",0.765,0.490359477124183
+hwu,"learned, no cross-encoder",0.77,0.4930194805194805
+hwu,"learned, no cross-encoder",0.775,0.4953225806451612
+hwu,"learned, no cross-encoder",0.78,0.4979166666666667
+hwu,"learned, no cross-encoder",0.785,0.5006369426751592
+hwu,"learned, no cross-encoder",0.79,0.5033227848101266
+hwu,"learned, no cross-encoder",0.795,0.5061320754716981
+hwu,"learned, no cross-encoder",0.8,0.50921875
+hwu,"learned, no cross-encoder",0.805,0.5119565217391304
+hwu,"learned, no cross-encoder",0.81,0.5145061728395062
+hwu,"learned, no cross-encoder",0.815,0.5167177914110429
+hwu,"learned, no cross-encoder",0.82,0.5190548780487805
+hwu,"learned, no cross-encoder",0.825,0.5216666666666666
+hwu,"learned, no cross-encoder",0.83,0.5242469879518072
+hwu,"learned, no cross-encoder",0.835,0.5266467065868263
+hwu,"learned, no cross-encoder",0.84,0.5288690476190476
+hwu,"learned, no cross-encoder",0.845,0.531508875739645
+hwu,"learned, no cross-encoder",0.85,0.5335294117647059
+hwu,"learned, no cross-encoder",0.855,0.5359649122807018
+hwu,"learned, no cross-encoder",0.86,0.5380813953488373
+hwu,"learned, no cross-encoder",0.865,0.5407514450867053
+hwu,"learned, no cross-encoder",0.87,0.5429597701149426
+hwu,"learned, no cross-encoder",0.875,0.545
+hwu,"learned, no cross-encoder",0.88,0.5471590909090909
+hwu,"learned, no cross-encoder",0.885,0.5494350282485876
+hwu,"learned, no cross-encoder",0.89,0.5518258426966293
+hwu,"learned, no cross-encoder",0.895,0.5539106145251397
+hwu,"learned, no cross-encoder",0.9,0.5561111111111111
+hwu,"learned, no cross-encoder",0.905,0.5582872928176795
+hwu,"learned, no cross-encoder",0.91,0.5603021978021978
+hwu,"learned, no cross-encoder",0.915,0.562431693989071
+hwu,"learned, no cross-encoder",0.92,0.5644021739130435
+hwu,"learned, no cross-encoder",0.925,0.5664864864864865
+hwu,"learned, no cross-encoder",0.93,0.5688172043010753
+hwu,"learned, no cross-encoder",0.935,0.5705882352941176
+hwu,"learned, no cross-encoder",0.94,0.5726063829787233
+hwu,"learned, no cross-encoder",0.945,0.5748677248677249
+hwu,"learned, no cross-encoder",0.95,0.5768421052631579
+hwu,"learned, no cross-encoder",0.955,0.5789267015706806
+hwu,"learned, no cross-encoder",0.96,0.5811197916666667
+hwu,"learned, no cross-encoder",0.965,0.5832901554404145
+hwu,"learned, no cross-encoder",0.97,0.5853092783505155
+hwu,"learned, no cross-encoder",0.975,0.5874358974358974
+hwu,"learned, no cross-encoder",0.98,0.5895408163265307
+hwu,"learned, no cross-encoder",0.985,0.5916243654822335
+hwu,"learned, no cross-encoder",0.99,0.5936868686868687
+hwu,"learned, no cross-encoder",0.995,0.5956030150753768
+hwu,"learned, no cross-encoder",1.0,0.5975
+hwu,learned verifier,0.005,0.1
+hwu,learned verifier,0.01,0.1
+hwu,learned verifier,0.015,0.1
+hwu,learned verifier,0.02,0.1125
+hwu,learned verifier,0.025,0.13
+hwu,learned verifier,0.03,0.1291666666666666
+hwu,learned verifier,0.035,0.1285714285714285
+hwu,learned verifier,0.04,0.13125
+hwu,learned verifier,0.045,0.1388888888888889
+hwu,learned verifier,0.05,0.14
+hwu,learned verifier,0.055,0.1340909090909091
+hwu,learned verifier,0.06,0.1291666666666666
+hwu,learned verifier,0.065,0.1326923076923077
+hwu,learned verifier,0.07,0.1339285714285714
+hwu,learned verifier,0.075,0.1433333333333333
+hwu,learned verifier,0.08,0.1484375
+hwu,learned verifier,0.085,0.1485294117647058
+hwu,learned verifier,0.09,0.15
+hwu,learned verifier,0.095,0.1592105263157894
+hwu,learned verifier,0.1,0.1575
+hwu,learned verifier,0.105,0.1583333333333333
+hwu,learned verifier,0.11,0.1613636363636363
+hwu,learned verifier,0.115,0.1619565217391304
+hwu,learned verifier,0.12,0.1635416666666666
+hwu,learned verifier,0.125,0.16
+hwu,learned verifier,0.13,0.1605769230769231
+hwu,learned verifier,0.135,0.1592592592592592
+hwu,learned verifier,0.14,0.1580357142857142
+hwu,learned verifier,0.145,0.1594827586206896
+hwu,learned verifier,0.15,0.1608333333333333
+hwu,learned verifier,0.155,0.1620967741935484
+hwu,learned verifier,0.16,0.1640625
+hwu,learned verifier,0.165,0.1643939393939394
+hwu,learned verifier,0.17,0.1669117647058823
+hwu,learned verifier,0.175,0.1678571428571428
+hwu,learned verifier,0.18,0.1694444444444444
+hwu,learned verifier,0.185,0.1716216216216216
+hwu,learned verifier,0.19,0.1730263157894737
+hwu,learned verifier,0.195,0.175
+hwu,learned verifier,0.2,0.175
+hwu,learned verifier,0.205,0.1780487804878048
+hwu,learned verifier,0.21,0.1803571428571428
+hwu,learned verifier,0.215,0.1843023255813953
+hwu,learned verifier,0.22,0.1857954545454545
+hwu,learned verifier,0.225,0.1888888888888888
+hwu,learned verifier,0.23,0.1896739130434782
+hwu,learned verifier,0.235,0.1904255319148936
+hwu,learned verifier,0.24,0.1901041666666666
+hwu,learned verifier,0.245,0.1938775510204081
+hwu,learned verifier,0.25,0.1935
+hwu,learned verifier,0.255,0.196078431372549
+hwu,learned verifier,0.26,0.198076923076923
+hwu,learned verifier,0.265,0.2014150943396226
+hwu,learned verifier,0.27,0.2023148148148148
+hwu,learned verifier,0.275,0.205
+hwu,learned verifier,0.28,0.2102678571428571
+hwu,learned verifier,0.285,0.2140350877192982
+hwu,learned verifier,0.29,0.2159482758620689
+hwu,learned verifier,0.295,0.2190677966101694
+hwu,learned verifier,0.3,0.2233333333333333
+hwu,learned verifier,0.305,0.2254098360655737
+hwu,learned verifier,0.31,0.2282258064516129
+hwu,learned verifier,0.315,0.2297619047619047
+hwu,learned verifier,0.32,0.233203125
+hwu,learned verifier,0.325,0.2357692307692307
+hwu,learned verifier,0.33,0.2386363636363636
+hwu,learned verifier,0.335,0.2410447761194029
+hwu,learned verifier,0.34,0.2433823529411764
+hwu,learned verifier,0.345,0.2471014492753623
+hwu,learned verifier,0.35,0.2507142857142857
+hwu,learned verifier,0.355,0.252112676056338
+hwu,learned verifier,0.36,0.2548611111111111
+hwu,learned verifier,0.365,0.2602739726027397
+hwu,learned verifier,0.37,0.2625
+hwu,learned verifier,0.375,0.2673333333333333
+hwu,learned verifier,0.38,0.2710526315789474
+hwu,learned verifier,0.385,0.275974025974026
+hwu,learned verifier,0.39,0.278525641025641
+hwu,learned verifier,0.395,0.2800632911392405
+hwu,learned verifier,0.4,0.28375
+hwu,learned verifier,0.405,0.2864197530864197
+hwu,learned verifier,0.41,0.2871951219512195
+hwu,learned verifier,0.415,0.2897590361445783
+hwu,learned verifier,0.42,0.2919642857142857
+hwu,learned verifier,0.425,0.2947058823529411
+hwu,learned verifier,0.43,0.2968023255813953
+hwu,learned verifier,0.435,0.300287356321839
+hwu,learned verifier,0.44,0.3028409090909091
+hwu,learned verifier,0.445,0.3058988764044943
+hwu,learned verifier,0.45,0.3094444444444444
+hwu,learned verifier,0.455,0.3112637362637362
+hwu,learned verifier,0.46,0.3144021739130435
+hwu,learned verifier,0.465,0.3155913978494624
+hwu,learned verifier,0.47,0.3186170212765957
+hwu,learned verifier,0.475,0.3202631578947368
+hwu,learned verifier,0.48,0.3223958333333333
+hwu,learned verifier,0.485,0.3242268041237113
+hwu,learned verifier,0.49,0.3255102040816326
+hwu,learned verifier,0.495,0.3272727272727272
+hwu,learned verifier,0.5,0.33
+hwu,learned verifier,0.505,0.3331683168316832
+hwu,learned verifier,0.51,0.3362745098039216
+hwu,learned verifier,0.515,0.3395631067961165
+hwu,learned verifier,0.52,0.3415865384615384
+hwu,learned verifier,0.525,0.3445238095238095
+hwu,learned verifier,0.53,0.3481132075471698
+hwu,learned verifier,0.535,0.3521028037383177
+hwu,learned verifier,0.54,0.3560185185185185
+hwu,learned verifier,0.545,0.3594036697247706
+hwu,learned verifier,0.55,0.3629545454545455
+hwu,learned verifier,0.555,0.3655405405405405
+hwu,learned verifier,0.56,0.3683035714285714
+hwu,learned verifier,0.565,0.3723451327433628
+hwu,learned verifier,0.57,0.3760964912280701
+hwu,learned verifier,0.575,0.3793478260869565
+hwu,learned verifier,0.58,0.3827586206896551
+hwu,learned verifier,0.585,0.3856837606837607
+hwu,learned verifier,0.59,0.388771186440678
+hwu,learned verifier,0.595,0.3913865546218487
+hwu,learned verifier,0.6,0.3947916666666666
+hwu,learned verifier,0.605,0.3977272727272727
+hwu,learned verifier,0.61,0.4014344262295082
+hwu,learned verifier,0.615,0.4048780487804878
+hwu,learned verifier,0.62,0.408266129032258
+hwu,learned verifier,0.625,0.4104
+hwu,learned verifier,0.63,0.4136904761904761
+hwu,learned verifier,0.635,0.4161417322834645
+hwu,learned verifier,0.64,0.4189453125
+hwu,learned verifier,0.645,0.4220930232558139
+hwu,learned verifier,0.65,0.4253846153846153
+hwu,learned verifier,0.655,0.4288167938931297
+hwu,learned verifier,0.66,0.4321969696969697
+hwu,learned verifier,0.665,0.4343984962406015
+hwu,learned verifier,0.67,0.4376865671641791
+hwu,learned verifier,0.675,0.4407407407407407
+hwu,learned verifier,0.68,0.4439338235294117
+hwu,learned verifier,0.685,0.4465328467153284
+hwu,learned verifier,0.69,0.4492753623188406
+hwu,learned verifier,0.695,0.4523381294964029
+hwu,learned verifier,0.7,0.4546428571428571
+hwu,learned verifier,0.705,0.4574468085106383
+hwu,learned verifier,0.71,0.4602112676056338
+hwu,learned verifier,0.715,0.4627622377622377
+hwu,learned verifier,0.72,0.4652777777777778
+hwu,learned verifier,0.725,0.4681034482758621
+hwu,learned verifier,0.73,0.4705479452054794
+hwu,learned verifier,0.735,0.473469387755102
+hwu,learned verifier,0.74,0.4761824324324324
+hwu,learned verifier,0.745,0.4788590604026845
+hwu,learned verifier,0.75,0.482
+hwu,learned verifier,0.755,0.4852649006622516
+hwu,learned verifier,0.76,0.487828947368421
+hwu,learned verifier,0.765,0.490359477124183
+hwu,learned verifier,0.77,0.4928571428571429
+hwu,learned verifier,0.775,0.4953225806451612
+hwu,learned verifier,0.78,0.4982371794871795
+hwu,learned verifier,0.785,0.5006369426751592
+hwu,learned verifier,0.79,0.5033227848101266
+hwu,learned verifier,0.795,0.5062893081761006
+hwu,learned verifier,0.8,0.50921875
+hwu,learned verifier,0.805,0.5119565217391304
+hwu,learned verifier,0.81,0.5143518518518518
+hwu,learned verifier,0.815,0.5165644171779141
+hwu,learned verifier,0.82,0.5192073170731707
+hwu,learned verifier,0.825,0.5216666666666666
+hwu,learned verifier,0.83,0.5242469879518072
+hwu,learned verifier,0.835,0.5266467065868263
+hwu,learned verifier,0.84,0.5288690476190476
+hwu,learned verifier,0.845,0.531508875739645
+hwu,learned verifier,0.85,0.5335294117647059
+hwu,learned verifier,0.855,0.5359649122807018
+hwu,learned verifier,0.86,0.5382267441860465
+hwu,learned verifier,0.865,0.5407514450867053
+hwu,learned verifier,0.87,0.542816091954023
+hwu,learned verifier,0.875,0.545
+hwu,learned verifier,0.88,0.5471590909090909
+hwu,learned verifier,0.885,0.5494350282485876
+hwu,learned verifier,0.89,0.5518258426966293
+hwu,learned verifier,0.895,0.5539106145251397
+hwu,learned verifier,0.9,0.5561111111111111
+hwu,learned verifier,0.905,0.5582872928176795
+hwu,learned verifier,0.91,0.5604395604395604
+hwu,learned verifier,0.915,0.562431693989071
+hwu,learned verifier,0.92,0.5644021739130435
+hwu,learned verifier,0.925,0.5664864864864865
+hwu,learned verifier,0.93,0.5688172043010753
+hwu,learned verifier,0.935,0.5705882352941176
+hwu,learned verifier,0.94,0.5726063829787233
+hwu,learned verifier,0.945,0.5748677248677249
+hwu,learned verifier,0.95,0.5768421052631579
+hwu,learned verifier,0.955,0.5789267015706806
+hwu,learned verifier,0.96,0.5811197916666667
+hwu,learned verifier,0.965,0.5832901554404145
+hwu,learned verifier,0.97,0.5853092783505155
+hwu,learned verifier,0.975,0.5874358974358974
+hwu,learned verifier,0.98,0.5895408163265307
+hwu,learned verifier,0.985,0.5916243654822335
+hwu,learned verifier,0.99,0.5936868686868687
+hwu,learned verifier,0.995,0.5956030150753768
+hwu,learned verifier,1.0,0.5975
+hwu,similarity + guard,0.005,0.125
+hwu,similarity + guard,0.01,0.1
+hwu,similarity + guard,0.015,0.11666666666666667
+hwu,similarity + guard,0.02,0.125
+hwu,similarity + guard,0.025,0.12
+hwu,similarity + guard,0.03,0.13333333333333333
+hwu,similarity + guard,0.035,0.13214285714285715
+hwu,similarity + guard,0.04,0.128125
+hwu,similarity + guard,0.045,0.1388888888888889
+hwu,similarity + guard,0.05,0.1375
+hwu,similarity + guard,0.055,0.1340909090909091
+hwu,similarity + guard,0.06,0.13541666666666666
+hwu,similarity + guard,0.065,0.13076923076923078
+hwu,similarity + guard,0.07,0.14107142857142857
+hwu,similarity + guard,0.075,0.145
+hwu,similarity + guard,0.08,0.146875
+hwu,similarity + guard,0.085,0.14558823529411766
+hwu,similarity + guard,0.09,0.15138888888888888
+hwu,similarity + guard,0.095,0.1513157894736842
+hwu,similarity + guard,0.1,0.155
+hwu,similarity + guard,0.105,0.15476190476190477
+hwu,similarity + guard,0.11,0.15795454545454546
+hwu,similarity + guard,0.115,0.1565217391304348
+hwu,similarity + guard,0.12,0.159375
+hwu,similarity + guard,0.125,0.157
+hwu,similarity + guard,0.13,0.15673076923076923
+hwu,similarity + guard,0.135,0.1574074074074074
+hwu,similarity + guard,0.14,0.15625
+hwu,similarity + guard,0.145,0.15862068965517243
+hwu,similarity + guard,0.15,0.16
+hwu,similarity + guard,0.155,0.16129032258064516
+hwu,similarity + guard,0.16,0.16328125
+hwu,similarity + guard,0.165,0.16742424242424242
+hwu,similarity + guard,0.17,0.16691176470588234
+hwu,similarity + guard,0.175,0.16642857142857143
+hwu,similarity + guard,0.18,0.17083333333333334
+hwu,similarity + guard,0.185,0.17297297297297298
+hwu,similarity + guard,0.19,0.1763157894736842
+hwu,similarity + guard,0.195,0.1794871794871795
+hwu,similarity + guard,0.2,0.18125
+hwu,similarity + guard,0.205,0.18109756097560975
+hwu,similarity + guard,0.21,0.18035714285714285
+hwu,similarity + guard,0.215,0.1808139534883721
+hwu,similarity + guard,0.22,0.18693181818181817
+hwu,similarity + guard,0.225,0.18833333333333332
+hwu,similarity + guard,0.23,0.18858695652173912
+hwu,similarity + guard,0.235,0.19042553191489361
+hwu,similarity + guard,0.24,0.19114583333333332
+hwu,similarity + guard,0.245,0.19387755102040816
+hwu,similarity + guard,0.25,0.198
+hwu,similarity + guard,0.255,0.2
+hwu,similarity + guard,0.26,0.20192307692307693
+hwu,similarity + guard,0.265,0.20424528301886793
+hwu,similarity + guard,0.27,0.20787037037037037
+hwu,similarity + guard,0.275,0.21227272727272728
+hwu,similarity + guard,0.28,0.21830357142857143
+hwu,similarity + guard,0.285,0.22105263157894736
+hwu,similarity + guard,0.29,0.22413793103448276
+hwu,similarity + guard,0.295,0.2266949152542373
+hwu,similarity + guard,0.3,0.22916666666666666
+hwu,similarity + guard,0.305,0.22868852459016392
+hwu,similarity + guard,0.31,0.23266129032258065
+hwu,similarity + guard,0.315,0.2369047619047619
+hwu,similarity + guard,0.32,0.241015625
+hwu,similarity + guard,0.325,0.24423076923076922
+hwu,similarity + guard,0.33,0.24545454545454545
+hwu,similarity + guard,0.335,0.24738805970149252
+hwu,similarity + guard,0.34,0.25073529411764706
+hwu,similarity + guard,0.345,0.25471014492753624
+hwu,similarity + guard,0.35,0.2571428571428571
+hwu,similarity + guard,0.355,0.26091549295774646
+hwu,similarity + guard,0.36,0.2652777777777778
+hwu,similarity + guard,0.365,0.26746575342465756
+hwu,similarity + guard,0.37,0.2716216216216216
+hwu,similarity + guard,0.375,0.27566666666666667
+hwu,similarity + guard,0.38,0.2776315789473684
+hwu,similarity + guard,0.385,0.2814935064935065
+hwu,similarity + guard,0.39,0.2846153846153846
+hwu,similarity + guard,0.395,0.2870253164556962
+hwu,similarity + guard,0.4,0.2884375
+hwu,similarity + guard,0.405,0.2916666666666667
+hwu,similarity + guard,0.41,0.2948170731707317
+hwu,similarity + guard,0.415,0.29819277108433734
+hwu,similarity + guard,0.42,0.29910714285714285
+hwu,similarity + guard,0.425,0.30176470588235293
+hwu,similarity + guard,0.43,0.30377906976744184
+hwu,similarity + guard,0.435,0.30689655172413793
+hwu,similarity + guard,0.44,0.309375
+hwu,similarity + guard,0.445,0.31320224719101125
+hwu,similarity + guard,0.45,0.3161111111111111
+hwu,similarity + guard,0.455,0.31758241758241756
+hwu,similarity + guard,0.46,0.3190217391304348
+hwu,similarity + guard,0.465,0.3217741935483871
+hwu,similarity + guard,0.47,0.32313829787234044
+hwu,similarity + guard,0.475,0.3244736842105263
+hwu,similarity + guard,0.48,0.3263020833333333
+hwu,similarity + guard,0.485,0.32989690721649484
+hwu,similarity + guard,0.49,0.33137755102040817
+hwu,similarity + guard,0.495,0.33484848484848484
+hwu,similarity + guard,0.5,0.3375
+hwu,similarity + guard,0.505,0.3400990099009901
+hwu,similarity + guard,0.51,0.3443627450980392
+hwu,similarity + guard,0.515,0.34733009708737866
+hwu,similarity + guard,0.52,0.35096153846153844
+hwu,similarity + guard,0.525,0.35523809523809524
+hwu,similarity + guard,0.53,0.3591981132075472
+hwu,similarity + guard,0.535,0.36121495327102804
+hwu,similarity + guard,0.54,0.3638888888888889
+hwu,similarity + guard,0.545,0.3669724770642202
+hwu,similarity + guard,0.55,0.3704545454545455
+hwu,similarity + guard,0.555,0.375
+hwu,similarity + guard,0.56,0.37745535714285716
+hwu,similarity + guard,0.565,0.38097345132743365
+hwu,similarity + guard,0.57,0.38377192982456143
+hwu,similarity + guard,0.575,0.3858695652173913
+hwu,similarity + guard,0.58,0.3898706896551724
+hwu,similarity + guard,0.585,0.3935897435897436
+hwu,similarity + guard,0.59,0.3961864406779661
+hwu,similarity + guard,0.595,0.3983193277310924
+hwu,similarity + guard,0.6,0.401875
+hwu,similarity + guard,0.605,0.40475206611570247
+hwu,similarity + guard,0.61,0.40758196721311474
+hwu,similarity + guard,0.615,0.41036585365853656
+hwu,similarity + guard,0.62,0.4137096774193548
+hwu,similarity + guard,0.625,0.4164
+hwu,similarity + guard,0.63,0.41944444444444445
+hwu,similarity + guard,0.635,0.42244094488188977
+hwu,similarity + guard,0.64,0.42578125
+hwu,similarity + guard,0.645,0.42868217054263563
+hwu,similarity + guard,0.65,0.43173076923076925
+hwu,similarity + guard,0.655,0.4347328244274809
+hwu,similarity + guard,0.66,0.43787878787878787
+hwu,similarity + guard,0.665,0.4404135338345865
+hwu,similarity + guard,0.67,0.44347014925373135
+hwu,similarity + guard,0.675,0.44722222222222224
+hwu,similarity + guard,0.68,0.4505514705882353
+hwu,similarity + guard,0.685,0.45328467153284674
+hwu,similarity + guard,0.69,0.4563405797101449
+hwu,similarity + guard,0.695,0.4595323741007194
+hwu,similarity + guard,0.7,0.46339285714285716
+hwu,similarity + guard,0.705,0.4671985815602837
+hwu,similarity + guard,0.71,0.47007042253521125
+hwu,similarity + guard,0.715,0.47325174825174826
+hwu,similarity + guard,0.72,0.4765625
+hwu,similarity + guard,0.725,0.47982758620689653
+hwu,similarity + guard,0.73,0.4827054794520548
+hwu,similarity + guard,0.735,0.48554421768707484
